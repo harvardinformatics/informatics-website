@@ -69,6 +69,13 @@
   gap: 1rem;
 }
 
+/* Modifier: left-aligned button row, with any inline label vertically centered on the buttons.
+   Use as {: .button-row .button-row--left } — plain .button-row is unchanged. */
+.button-row.button-row--left {
+  justify-content: flex-start;
+  align-items: center;
+}
+
 .md-button.is-disabled {
   background-color: #bdbdbd !important;
   border-color: #bdbdbd !important;

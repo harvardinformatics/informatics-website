@@ -384,3 +384,19 @@ You can also check out the final [day 3 exercise](../workshops/python-intensive/
 [Introduction to Python Landing Page :material-arrow-right:](../workshops/python-intensive/index.md){ .md-button .md-button--primary .centered }
 
 -->
+
+#### Generative AI and Data Analysis
+
+**November 12 & 19, 2026, 9:30-11:30am (virtual)**
+
+Do you want to learn how to responsibly use agentic generative AI tools like Claude to help analyze your data, but are afraid of letting it loose on your own research data? Have you only used chat windows or code completion and are curious what the big deal with “agentic” generative AI is?
+
+In this two part workshop, we'll do hands on activities centered around end-to-end data analysis of fun and small datasets with generative AI assistance. Portions of this workshop will use one of two real datasets. You can pick from either one, but everybody is going to the same zoom meeting: **🦠🧬E. coli Long Term Evolution Experiment** [Data from [Favate et al. eLife 2022 :octicons-link-external-24:](https://doi.org/10.7554/eLife.81979){:target="_blank"}] or **🐀⚡ Rat Boxes in Cambridge** [Data from [Cambridge Open Data :octicons-link-external-24:](https://data.cambridgema.gov/){:target="_blank"}].
+
+**Session 1 (November 12)**: For the first session, we’ll start with a short demo highlighting the choices AI makes for you. Then for the first breakout session, everyone will run the same prompt on one of the datasets to explore the variability of LLM responses. Next, you’ll work in small groups on the same prompt/question and compare notes. The goal of this day is to explore and develop a feel for how to use genAI.
+
+**Session 2 (November 19)**: We will focus on how to use generative AI to create **reproducible and rigorous** analysis. We'll learn about agent skills, guardrails, and project organization for AI-assisted data analysis. We’ll walk through best practices and pitfalls while we reorganize the previous session's project, then test the new setup in small groups. Finally, we’ll do a show and tell and learn from each other. 
+
+For more information and registration, click the button below:
+
+[Register Here :octicons-link-external-24:](https://docs.google.com/forms/d/e/1FAIpQLSe52EZeC6FmoAz35bu3gv6QA2U5FGws5Fgg3W-37XFbeb9NJg/viewform){:target="_blank" .md-button .md-button--primary .centered }

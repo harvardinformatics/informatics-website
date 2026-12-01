@@ -32,6 +32,37 @@
         padding-top: 0 !important;
     }
 
+    /* TEST: logo lockup in the home banner, shown in place of the tagline */
+    /* .banner-lockup {
+        display: flex;
+        align-items: center;
+        gap: 1.2rem;
+        margin-bottom: 1rem;
+        color: #ffffff;
+        filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.6));
+    }
+    .banner-lockup-icon {
+        height: 3rem;
+        width: auto;
+    }
+    .banner-lockup-rule {
+        align-self: stretch;
+        width: 2px;
+        background: rgba(255, 255, 255, 0.55);
+    }
+    .banner-lockup-text {
+        font-size: 1.6rem;
+        font-weight: 700;
+        line-height: 1.1;
+        letter-spacing: 0.04em;
+    }
+    @media (max-width: 600px) {
+        .banner-lockup { gap: 0.8rem; }
+        .banner-lockup-icon { height: 2.2rem; }
+        .banner-lockup-text { font-size: 1.15rem; }
+    } */
+    /* END TEST */
+
 </style>
 
 <!-- Main site entry button descriptions -->
@@ -43,6 +74,13 @@
                 <div class="col-6-24 margin"></div>
 
                 <div class="col-8-24 banner-content">
+                    <!-- TEST: logo lockup in place of the tagline -->
+                    <!-- <div class="banner-lockup" role="img" aria-label="Harvard Informatics">
+                        <img class="banner-lockup-icon" src="{{ 'img/fasifx/lineage-right-dark.svg' | url }}" alt="" draggable="false">
+                        <span class="banner-lockup-rule"></span>
+                        <span class="banner-lockup-text">HARVARD<br/>INFORMATICS</span>
+                    </div> -->
+                    <!-- END TEST -->
                     <div class="banner-title md-typeset">
                         <span class="home-tagline">{{ config.extra.home_tagline }}</span><br/>
                         {{ config.extra.home_description }}

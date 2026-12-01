@@ -78,7 +78,8 @@ theme:
     - announce.dismiss
   language: en
   favicon: img/fasifx/Icon_bw.png 
-  logo: img/fasifx/fas-shield-logo.png
+  # logo: img/fasifx/harvard-shield-lineage-header.svg
+  logo: img/fasifx/fas-shield-logo.png   # previous header logo (shield only)
   palette:
     scheme: default
     primary: custom

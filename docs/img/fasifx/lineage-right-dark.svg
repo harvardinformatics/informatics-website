@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="5 12 89 76" width="89" height="76">
+  <title>FAS Informatics</title>
+  <!-- Lineage mark (tree facing right) for dark backgrounds. Transparent background, cropped tight to the artwork. -->
+  <path d="M8 43 H18 M18 22 V64 M18 22 H40 M18 64 H29 M29 50 V78 M29 50 H40 M29 78 H40" fill="none" stroke="#E0566B" stroke-width="6" stroke-linecap="square"/>
+  <rect x="40" y="12" width="54" height="20" fill="#FFFFFF"/>
+  <rect x="40" y="40" width="26" height="20" fill="#FFFFFF"/>
+  <rect x="40" y="68" width="44" height="20" fill="#FFFFFF"/>
+</svg>

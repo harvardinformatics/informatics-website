@@ -5,33 +5,43 @@ description: "A list of upcoming events and workshops and past workshop content 
 
 # Events & Workshops
 
-The FAS Informatics Group creates hosts events such as workshops, both online and in-person. Here is a list of upcoming events, as well as current and past workshop content!
+The FAS Informatics Group creates and hosts events such as workshops, short trainings, user groups, and office hours, both online and in-person. Here is a list of upcoming events, as well as current and past workshop content!
 
 ## Upcoming Events & Workshops
 
-### :material-tools: Workshops
-
-#### Generative AI and Data Analysis
-
-**November 12 & 19, 2026, 9:30-11:30am (virtual)**
-
-Do you want to learn how to responsibly use agentic generative AI tools like Claude to help analyze your data, but are afraid of letting it loose on your own research data? Have you only used chat windows or code completion and are curious what the big deal with “agentic” generative AI is?
-
-In this two part workshop, we'll do hands on activities centered around end-to-end data analysis of fun and small datasets with generative AI assistance. Portions of this workshop will use one of two real datasets. You can pick from either one, but everybody is going to the same zoom meeting: **🦠🧬E. coli Long Term Evolution Experiment** [Data from [Favate et al. eLife 2022 :octicons-link-external-24:](https://doi.org/10.7554/eLife.81979){:target="_blank"}] or **🐀⚡ Rat Boxes in Cambridge** [Data from [Cambridge Open Data :octicons-link-external-24:](https://data.cambridgema.gov/){:target="_blank"}].
-
-**Session 1 (November 12)**: For the first session, we’ll start with a short demo highlighting the choices AI makes for you. Then for the first breakout session, everyone will run the same prompt on one of the datasets to explore the variability of LLM responses. Next, you’ll work in small groups on the same prompt/question and compare notes. The goal of this day is to explore and develop a feel for how to use genAI.
-
-**Session 2 (November 19)**: We will focus on how to use generative AI to create **reproducible and rigorous** analysis. We'll learn about agent skills, guardrails, and project organization for AI-assisted data analysis. We’ll walk through best practices and pitfalls while we reorganize the previous session's project, then test the new setup in small groups. Finally, we’ll do a show and tell and learn from each other. 
-
-For more information and registration, click the button below:
-
-[Register Here :octicons-link-external-24:](https://docs.google.com/forms/d/e/1FAIpQLSe52EZeC6FmoAz35bu3gv6QA2U5FGws5Fgg3W-37XFbeb9NJg/viewform){:target="_blank" .md-button .md-button--primary .centered }
+<!-- ### :material-tools: Workshops -->
 
 <!-- --- -->
 
-<!-- ### :material-monitor-account: Short Trainings (virtual) -->
+### :material-monitor-account: Short Trainings (virtual)
+
+#### Introduction to single-cell RNA-seq
+
+*Part 1: December 8, 2026 10 PM - 11 AM*
+
+*Part 2: December 15, 2026 10 PM - 11 AM*
+
+This 2 part training will introduce students to the basics of single-cell RNA-seq analysis. In the first session, we'll go over basic quality control of scRNA data. In the second session, we'll go over some downstream analysis of scRNA data.
+
+**Register**
+
+[Zoom Registration](https://harvard.zoom.us/meeting/register/fK2mS26iTDuqO6NhuEtGWA#/registration){ .md-button .md-button--primary .centered }
+
+**Part 1 content**
+
+[Download RMD file :octicons-download-24:](../workshops/short-trainings/scRNA-intro/SinglecellRNAseq.Rmd){ .md-button }
+[View rendered notebook :material-arrow-right:](../workshops/short-trainings/scRNA-intro/SinglecellRNAseq.md){ .md-button }
+{: .button-row }
+
+**Part 2 content**
+
+[Download RMD file :octicons-download-24:](../workshops/short-trainings/scRNA-intro/SinglecellRNAseq_part2.Rmd){ .md-button }
+[View rendered notebook :material-arrow-right:](../workshops/short-trainings/scRNA-intro/SinglecellRNAseq_part2.md){ .md-button }
+{: .button-row }
 
 ---
+
+<!-- Our Fall 2026 workshops have concluded. Check back soon for our Spring 2027 schedule! -->
 
 *To view our most up to date workshop materials, check the [Latest Workshop Content](#latest-workshop-content) section below.*
 
@@ -71,7 +81,7 @@ Fall 2026 Programming & Pizza dates:
 
 <span style="color:gray;">:fontawesome-solid-pizza-slice: October 14, Northwest Building room B227.45, 4:00-6:00PM</span>
 
-:fontawesome-solid-pizza-slice: November 11, Northwest Building room B227.45, 4:00-6:00PM
+<span style="color:gray;">:fontawesome-solid-pizza-slice: November 11, Northwest Building room B227.45, 4:00-6:00PM</span>
 
 :fontawesome-solid-pizza-slice: December 9, Northwest Building room B227.45, 4:00-6:00PM
 
@@ -107,7 +117,7 @@ Want to use agentic AI tools like Claude on your own research data, but are wary
 
 **Week 2 - Launching GenAI Tools on FASRC Clusters (Virtual w/ [FASRC :octicons-link-external-24:](https://www.rc.fas.harvard.edu/))**: See [FASRC training materials :octicons-link-external-24:](https://docs.rc.fas.harvard.edu/kb/training-materials/){:target="_blank"}, under "Advanced trainings > Fall 2026" for session slides and videos.
 
-**Weeks 3 and 4 - Data Analysis with Agentic Tools (In-person)**: Use the tools from the previous sections to practice data analysis on real datasets! We will analyze different datasets in different tracks of the workshop, each of which is broken into two sessions. The skills demonstrated will be the same regardless of which dataset track you choose, so pick a dataset track that interests you! We analyzed two datasets in this portion of the workshop. See the github repos below for more info.
+**Weeks 3 and 4 - Data Analysis with Agentic Tools (In-person)**: Use the tools from the previous sections to practice data analysis on real datasets! We will analyze different datasets in different tracks of the workshop, each of which is broken into two sessions. The skills demonstrated will be the same regardless of which dataset track you choose, so pick a dataset track that interests you! We analyzed two datasets in this portion of the workshop. See the github repos below for more info. [Also offered as the standalone virtual workshop **Generative AI and Data Analysis**]
 
 [🦠🧬E. coli Long Term Evolution Experiment :octicons-link-external-24:](https://github.com/harvardinformatics/llm-workshop-ecoli){:target="_blank" .md-button .md-button--primary .centered }
 [🐀⚡ Rat Boxes in Cambridge :octicons-link-external-24:](https://github.com/harvardinformatics/llm-workshop-smart-rat){:target="_blank" .md-button .md-button--primary .centered }

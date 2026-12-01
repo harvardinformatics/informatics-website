@@ -1,0 +1,811 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logo concepts – FAS Informatics</title>
+<style>
+  :root {
+    --crimson: #A51C30;
+    --crimson-2: #E58B98;
+    --ink: #1e1e1e;
+    --page: #f6f5f3;
+    --card: #ffffff;
+    --muted: #666666;
+    --line: #e2e0dc;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 32px 20px 64px;
+    background: var(--page);
+    color: var(--ink);
+    font: 15px/1.5 "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 1100px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 6px; }
+  .intro { color: var(--muted); max-width: 75ch; margin: 0 0 28px; }
+  .concept {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 22px;
+    margin-bottom: 24px;
+  }
+  .concept h2 { margin: 0; font-size: 19px; }
+  .concept h2 span { color: var(--muted); font-weight: 400; font-size: 14px; margin-left: 8px; }
+  .concept p { margin: 6px 0 16px; max-width: 80ch; }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+  .tile {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 190px;
+  }
+  .label { font-size: 12px; color: var(--muted); align-self: flex-start; }
+  .dark {
+    background: #1e1e1e;
+    color: #ffffff;
+    border-color: #1e1e1e;
+    --crimson: #E0566B;
+    --crimson-2: #F4B3BD;
+  }
+  .dark .label { color: #aaaaaa; }
+  .tile.wide { grid-column: 1 / -1; min-height: 0; }
+  .lockups { display: flex; flex-wrap: wrap; gap: 12px; width: 100%; }
+  .lockups > div { flex: 1 1 340px; border-radius: 6px; padding: 18px; display: flex; justify-content: center; }
+  .lockups > div:not(.dark) { border: 1px solid var(--line); }
+  .lockup { width: 100%; max-width: 400px; height: auto; }
+  .sizes { display: flex; align-items: flex-end; gap: 18px; }
+  .sizes figure { margin: 0; text-align: center; font-size: 11px; color: var(--muted); }
+  .sizes svg, .sizes img { display: block; margin: 0 auto 4px; }
+
+  /* SVG paint classes */
+  .ink { fill: currentColor; }
+  .cr  { fill: var(--crimson); }
+  .cr2 { fill: var(--crimson-2); }
+  .tree { fill: none; stroke: var(--crimson); stroke-width: 6; stroke-linecap: square; stroke-linejoin: miter; }
+  .rtree { fill: none; stroke: var(--crimson); stroke-width: 4; stroke-linecap: square; stroke-linejoin: miter; }
+  .bars { fill: none; stroke: currentColor; stroke-width: 8; stroke-linecap: butt; }
+  .thresh { fill: none; stroke: var(--crimson); stroke-width: 2; stroke-dasharray: 4 3; }
+  .round { font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 36px 0 12px; }
+
+  /* Mock of the Material site header (real colors, title and tabs) */
+  .hdr-list { display: grid; gap: 16px; width: 100%; }
+  .hdr-list figure { margin: 0; }
+  .hdr-list figcaption { font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+  .hdr-wrap { overflow-x: auto; border-radius: 6px; }
+  .hdr, .hdr-tabs {
+    min-width: 760px;
+    background: #1e1e1e;
+    color: #ffffff;
+    font-family: Roboto, "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif;
+    --crimson: #E0566B;
+    --crimson-2: #F4B3BD;
+  }
+  .hdr { height: 48px; display: flex; align-items: center; gap: 16px; padding: 0 16px; }
+  .hdr svg, .hdr img { display: block; flex: none; }
+  .hdr-title { font-size: 18px; font-weight: 700; white-space: nowrap; }
+  .hdr-search {
+    margin-left: auto; width: 200px; padding: 6px 12px; border-radius: 4px;
+    background: rgba(255, 255, 255, 0.12); color: rgba(255, 255, 255, 0.7); font-size: 14px;
+  }
+  .hdr-tabs { display: flex; gap: 32px; padding: 4px 16px 14px; font-size: 14px; }
+  .hdr-tabs span { opacity: 0.7; white-space: nowrap; }
+  .hdr-tabs span.on { opacity: 1; }
+  .hdr.mono { --crimson: #ffffff; --crimson-2: #ffffff; }
+  .wordmark {
+    fill: currentColor;
+    font-family: "Montserrat", "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    font-weight: 800;
+    font-size: 38px;
+    letter-spacing: 0.04em;
+  }
+  .notes { color: var(--muted); font-size: 13px; }
+  .notes li { margin-bottom: 4px; }
+</style>
+</head>
+<body>
+
+<!-- ============ Icon definitions (each is a 100x100 SVG symbol) ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+
+    <!-- 1. Lineage: three bars standing on a small phylogeny -->
+    <symbol id="lineage" viewBox="0 0 100 100">
+      <path class="tree" d="M22 62 V84 M64 73 V84 M50 62 V73 M78 62 V73 M22 84 H64 M50 73 H78 M43 84 V94"/>
+      <rect class="ink" x="12" y="8"  width="20" height="54"/>
+      <rect class="ink" x="40" y="36" width="20" height="26"/>
+      <rect class="ink" x="68" y="18" width="20" height="44"/>
+    </symbol>
+
+    <!-- 2. Base-pair H: two backbones joined by base-pair rungs -->
+    <symbol id="ladder" viewBox="0 0 100 100">
+      <rect class="ink" x="14" y="8" width="18" height="84"/>
+      <rect class="ink" x="68" y="8" width="18" height="84"/>
+      <rect class="cr"  x="32" y="25" width="17" height="10"/>
+      <rect class="cr2" x="51" y="25" width="17" height="10"/>
+      <rect class="cr2" x="32" y="45" width="17" height="10"/>
+      <rect class="cr"  x="51" y="45" width="17" height="10"/>
+      <rect class="cr"  x="32" y="65" width="17" height="10"/>
+      <rect class="cr2" x="51" y="65" width="17" height="10"/>
+    </symbol>
+
+    <!-- 3. Heatmap H: an H picked out of a 5x5 expression matrix -->
+    <symbol id="heatmap" viewBox="0 0 100 100">
+      <g class="cr">
+        <!-- row 0 -->
+        <rect x="4"  y="4" width="16" height="16" rx="2" fill-opacity="1"/>
+        <rect x="23" y="4" width="16" height="16" rx="2" fill-opacity="0.18"/>
+        <rect x="42" y="4" width="16" height="16" rx="2" fill-opacity="0.30"/>
+        <rect x="61" y="4" width="16" height="16" rx="2" fill-opacity="0.12"/>
+        <rect x="80" y="4" width="16" height="16" rx="2" fill-opacity="0.90"/>
+        <!-- row 1 -->
+        <rect x="4"  y="23" width="16" height="16" rx="2" fill-opacity="0.85"/>
+        <rect x="23" y="23" width="16" height="16" rx="2" fill-opacity="0.25"/>
+        <rect x="42" y="23" width="16" height="16" rx="2" fill-opacity="0.12"/>
+        <rect x="61" y="23" width="16" height="16" rx="2" fill-opacity="0.30"/>
+        <rect x="80" y="23" width="16" height="16" rx="2" fill-opacity="1"/>
+        <!-- row 2 (crossbar) -->
+        <rect x="4"  y="42" width="16" height="16" rx="2" fill-opacity="1"/>
+        <rect x="23" y="42" width="16" height="16" rx="2" fill-opacity="0.90"/>
+        <rect x="42" y="42" width="16" height="16" rx="2" fill-opacity="1"/>
+        <rect x="61" y="42" width="16" height="16" rx="2" fill-opacity="0.85"/>
+        <rect x="80" y="42" width="16" height="16" rx="2" fill-opacity="1"/>
+        <!-- row 3 -->
+        <rect x="4"  y="61" width="16" height="16" rx="2" fill-opacity="0.90"/>
+        <rect x="23" y="61" width="16" height="16" rx="2" fill-opacity="0.12"/>
+        <rect x="42" y="61" width="16" height="16" rx="2" fill-opacity="0.28"/>
+        <rect x="61" y="61" width="16" height="16" rx="2" fill-opacity="0.18"/>
+        <rect x="80" y="61" width="16" height="16" rx="2" fill-opacity="0.85"/>
+        <!-- row 4 -->
+        <rect x="4"  y="80" width="16" height="16" rx="2" fill-opacity="1"/>
+        <rect x="23" y="80" width="16" height="16" rx="2" fill-opacity="0.30"/>
+        <rect x="42" y="80" width="16" height="16" rx="2" fill-opacity="0.15"/>
+        <rect x="61" y="80" width="16" height="16" rx="2" fill-opacity="0.22"/>
+        <rect x="80" y="80" width="16" height="16" rx="2" fill-opacity="0.95"/>
+      </g>
+    </symbol>
+
+    <!-- 4. Pileup H: staggered sequencing reads with a variant column -->
+    <symbol id="pileup" viewBox="0 0 100 100">
+      <g class="ink">
+        <!-- left stem -->
+        <rect x="8"  y="3"  width="26" height="10" rx="2"/>
+        <rect x="12" y="17" width="24" height="10" rx="2"/>
+        <rect x="6"  y="31" width="25" height="10" rx="2"/>
+        <rect x="10" y="59" width="26" height="10" rx="2"/>
+        <rect x="6"  y="73" width="26" height="10" rx="2"/>
+        <rect x="11" y="87" width="24" height="10" rx="2"/>
+        <!-- crossbar row -->
+        <rect x="6"  y="45" width="27" height="10" rx="2"/>
+        <rect x="37" y="45" width="26" height="10" rx="2"/>
+        <rect x="67" y="45" width="27" height="10" rx="2"/>
+        <!-- right stem -->
+        <rect x="66" y="3"  width="26" height="10" rx="2"/>
+        <rect x="64" y="17" width="26" height="10" rx="2"/>
+        <rect x="69" y="31" width="25" height="10" rx="2"/>
+        <rect x="65" y="59" width="26" height="10" rx="2"/>
+        <rect x="68" y="73" width="26" height="10" rx="2"/>
+        <rect x="64" y="87" width="25" height="10" rx="2"/>
+      </g>
+      <!-- variant column: every read covering this position carries the alt base -->
+      <g class="cr">
+        <rect x="77" y="3"  width="5" height="10"/>
+        <rect x="77" y="17" width="5" height="10"/>
+        <rect x="77" y="31" width="5" height="10"/>
+        <rect x="77" y="45" width="5" height="10"/>
+        <rect x="77" y="59" width="5" height="10"/>
+        <rect x="77" y="73" width="5" height="10"/>
+        <rect x="77" y="87" width="5" height="10"/>
+      </g>
+    </symbol>
+
+    <!-- 5. Ring: circular phylogeny with bars at the tips -->
+    <symbol id="ring" viewBox="0 0 100 100">
+      <path class="rtree" d="M40 50 H60
+        M57.071 42.929 A10 10 0 0 1 57.071 57.071
+        M42.929 57.071 A10 10 0 0 1 42.929 42.929
+        M57.071 42.929 L64.142 35.858  M57.071 57.071 L64.142 64.142
+        M42.929 57.071 L35.858 64.142  M42.929 42.929 L35.858 35.858
+        M57.654 31.522 A20 20 0 0 1 68.478 42.346
+        M68.478 57.654 A20 20 0 0 1 57.654 68.478
+        M42.346 68.478 A20 20 0 0 1 31.522 57.654
+        M31.522 42.346 A20 20 0 0 1 42.346 31.522
+        M57.654 31.522 L61.480 22.284  M68.478 42.346 L77.716 38.520
+        M68.478 57.654 L77.716 61.480  M57.654 68.478 L61.480 77.716
+        M42.346 68.478 L38.520 77.716  M31.522 57.654 L22.284 61.480
+        M31.522 42.346 L22.284 38.520  M42.346 31.522 L38.520 22.284"/>
+      <path class="bars" d="M61.480 22.284 L66.838 9.349
+        M77.716 38.520 L86.031 35.075
+        M77.716 61.480 L93.422 67.986
+        M61.480 77.716 L64.159 84.184
+        M38.520 77.716 L33.927 88.803
+        M22.284 61.480 L7.502 67.603
+        M22.284 38.520 L14.893 35.458
+        M38.520 22.284 L34.310 12.121"/>
+    </symbol>
+
+    <!-- 6. Synteny: two chromosomes joined by alignment ribbons, two blocks swapped -->
+    <symbol id="synteny" viewBox="0 0 100 100">
+      <path class="cr2" d="M12 24 C12 50 14 50 14 76 L34 76 C34 50 30 50 30 24 Z"/>
+      <path class="cr" fill-opacity="0.9" d="M38 24 C38 50 66 50 66 76 L90 76 C90 50 60 50 60 24 Z"/>
+      <path class="cr" fill-opacity="0.6" d="M66 24 C66 50 38 50 38 76 L60 76 C60 50 90 50 90 24 Z"/>
+      <rect class="ink" x="4" y="12" width="92" height="12" rx="6"/>
+      <rect class="ink" x="4" y="76" width="92" height="12" rx="6"/>
+    </symbol>
+
+    <!-- 7. Peak: Manhattan-style genome scan with one significant peak -->
+    <symbol id="peak" viewBox="0 0 100 100">
+      <line class="thresh" x1="4" y1="36" x2="96" y2="36"/>
+      <g class="ink">
+        <!-- chromosome 1 -->
+        <circle cx="8" cy="90" r="3"/><circle cx="9" cy="82" r="3"/><circle cx="14" cy="88" r="3"/>
+        <circle cx="15" cy="79" r="3"/><circle cx="21" cy="90" r="3"/><circle cx="22" cy="83" r="3"/>
+        <circle cx="20" cy="74" r="3"/>
+        <!-- chromosome 3 (peak) -->
+        <circle cx="49" cy="90" r="3"/><circle cx="50" cy="82" r="3"/><circle cx="48" cy="74" r="3"/>
+        <circle cx="51" cy="66" r="3"/>
+        <circle cx="56" cy="90" r="3"/><circle cx="57" cy="82" r="3"/><circle cx="56" cy="74" r="3"/>
+        <circle cx="58" cy="66" r="3"/><circle cx="56" cy="58" r="3"/><circle cx="58" cy="50" r="3"/>
+        <circle cx="56" cy="42" r="3"/>
+        <circle cx="63" cy="89" r="3"/><circle cx="64" cy="81" r="3"/><circle cx="62" cy="73" r="3"/>
+        <circle cx="64" cy="65" r="3"/><circle cx="63" cy="57" r="3"/>
+      </g>
+      <g class="ink" fill-opacity="0.4">
+        <!-- chromosome 2 -->
+        <circle cx="29" cy="89" r="3"/><circle cx="30" cy="81" r="3"/><circle cx="35" cy="90" r="3"/>
+        <circle cx="36" cy="83" r="3"/><circle cx="42" cy="88" r="3"/><circle cx="43" cy="79" r="3"/>
+        <circle cx="37" cy="73" r="3"/>
+        <!-- chromosome 4 -->
+        <circle cx="71" cy="90" r="3"/><circle cx="72" cy="82" r="3"/><circle cx="77" cy="88" r="3"/>
+        <circle cx="78" cy="80" r="3"/><circle cx="84" cy="90" r="3"/><circle cx="85" cy="83" r="3"/>
+        <circle cx="91" cy="89" r="3"/><circle cx="92" cy="81" r="3"/><circle cx="86" cy="75" r="3"/>
+      </g>
+      <!-- above the significance line -->
+      <g class="cr">
+        <circle cx="57" cy="30" r="3"/><circle cx="55" cy="22" r="3"/><circle cx="57" cy="14" r="3"/>
+      </g>
+    </symbol>
+
+    <!-- 8. Contact map: Hi-C triangle with domains (TADs), a loop, and a chromosome in three pieces -->
+    <symbol id="contact" viewBox="0 0 100 100">
+      <g class="cr">
+        <polygon points="4,66 96,66 50,20" fill-opacity="0.2"/>
+        <polygon points="4,66 34,66 19,51" fill-opacity="0.65"/>
+        <polygon points="34,66 72,66 53,47" fill-opacity="0.65"/>
+        <polygon points="72,66 96,66 84,54" fill-opacity="0.65"/>
+        <polygon points="34,66 50,66 42,58"/>
+        <polygon points="80,66 96,66 88,58"/>
+      </g>
+      <circle class="ink" cx="53" cy="47" r="3"/>
+      <g class="ink">
+        <rect x="4"  y="72" width="28" height="8" rx="2"/>
+        <rect x="36" y="72" width="34" height="8" rx="2"/>
+        <rect x="74" y="72" width="22" height="8" rx="2"/>
+      </g>
+    </symbol>
+
+    <!-- 9. Clusters: three single-cell clusters, as in a UMAP -->
+    <symbol id="clusters" viewBox="0 0 100 100">
+      <g class="ink">
+        <circle cx="30" cy="32" r="3.5"/><circle cx="22" cy="28" r="3.5"/><circle cx="38" cy="28" r="3.5"/>
+        <circle cx="26" cy="20" r="3.5"/><circle cx="34" cy="20" r="3.5"/><circle cx="18" cy="36" r="3.5"/>
+        <circle cx="26" cy="39" r="3.5"/><circle cx="34" cy="40" r="3.5"/><circle cx="42" cy="35" r="3.5"/>
+        <circle cx="14" cy="27" r="3.5"/><circle cx="30" cy="12" r="3.5"/><circle cx="42" cy="22" r="3.5"/>
+      </g>
+      <g class="cr">
+        <circle cx="72" cy="44" r="3.5"/><circle cx="64" cy="40" r="3.5"/><circle cx="80" cy="40" r="3.5"/>
+        <circle cx="68" cy="52" r="3.5"/><circle cx="76" cy="52" r="3.5"/><circle cx="72" cy="34" r="3.5"/>
+        <circle cx="84" cy="48" r="3.5"/><circle cx="60" cy="48" r="3.5"/><circle cx="88" cy="38" r="3.5"/>
+        <circle cx="80" cy="30" r="3.5"/><circle cx="72" cy="60" r="3.5"/>
+      </g>
+      <g class="cr2">
+        <circle cx="40" cy="76" r="3.5"/><circle cx="32" cy="72" r="3.5"/><circle cx="48" cy="72" r="3.5"/>
+        <circle cx="36" cy="84" r="3.5"/><circle cx="44" cy="84" r="3.5"/><circle cx="28" cy="80" r="3.5"/>
+      </g>
+    </symbol>
+
+    <!-- 1b. Lineage, facing right: concept 1 rotated so the root is on the left -->
+    <symbol id="lineage-right" viewBox="0 0 100 100">
+      <path class="tree" d="M8 43 H18 M18 22 V64 M18 22 H40 M18 64 H29 M29 50 V78 M29 50 H40 M29 78 H40"/>
+      <rect class="ink" x="40" y="12" width="54" height="20"/>
+      <rect class="ink" x="40" y="40" width="26" height="20"/>
+      <rect class="ink" x="40" y="68" width="44" height="20"/>
+    </symbol>
+
+    <!-- Header lockup: Harvard shield | rule | Lineage facing right (226 x 100) -->
+    <symbol id="shield-lineage" viewBox="0 0 226 100">
+      <image href="../../docs/img/fasifx/fas-shield-logo.png" x="0" y="0" width="84" height="100"/>
+      <rect class="ink" x="100" y="8" width="4" height="84" fill-opacity="0.55"/>
+      <use href="#lineage-right" x="114.2" y="-8" width="116" height="116"/>
+    </symbol>
+
+  </defs>
+</svg>
+
+<main>
+  <h1>Logo concepts – Harvard FAS Informatics</h1>
+  <p class="intro">
+    Rough directions that bring bioinformatics into the mark, newest round first. Round 3 turns
+    Lineage to face right and pairs it with the Harvard shield in mockups of the site header.
+    Round 1 (1–4) has Lineage and three letter-based ideas, and Round 2 (5–9) is built around a
+    biological picture rather than a letter. Each concept is shown large on light and dark
+    backgrounds, at favicon sizes, and as a horizontal lockup with the name. These are sketches
+    meant to compare ideas, not finished artwork. The current mark is at the bottom for reference.
+  </p>
+
+  <h2 class="round">Round 3 – Lineage, facing right</h2>
+
+  <!-- ===================== 1b. Lineage, facing right ===================== -->
+  <section class="concept">
+    <h2>1b. Lineage, facing right <span>root on the left, tips on the right</span></h2>
+    <p>
+      Concept 1 turned so the tree grows left to right, the way most published trees are drawn. The
+      bars now sit beside the tips like a bar chart, which makes the “tree + data” reading clearer.
+      The bars and branching are the same as in concept 1.
+    </p>
+    <div class="tiles">
+      <div class="tile"><span class="label">Light</span>
+        <svg viewBox="0 0 100 100" width="140" height="140"><use href="#lineage-right"/></svg></div>
+      <div class="tile dark"><span class="label">Dark</span>
+        <svg viewBox="0 0 100 100" width="140" height="140"><use href="#lineage-right"/></svg></div>
+      <div class="tile"><span class="label">Small sizes</span>
+        <div class="sizes">
+          <figure><svg viewBox="0 0 100 100" width="64" height="64"><use href="#lineage-right"/></svg>64</figure>
+          <figure><svg viewBox="0 0 100 100" width="32" height="32"><use href="#lineage-right"/></svg>32</figure>
+          <figure><svg viewBox="0 0 100 100" width="16" height="16"><use href="#lineage-right"/></svg>16</figure>
+        </div></div>
+      <div class="tile wide"><span class="label">Lockup</span>
+        <div class="lockups">
+          <div><svg class="lockup" viewBox="0 0 480 100" overflow="visible" role="img" aria-label="Harvard Informatics">
+            <use href="#lineage-right" x="0" y="0" width="100" height="100"/>
+            <rect class="ink" x="122" y="6" width="3" height="88"/>
+            <text class="wordmark" x="146" y="43">HARVARD</text>
+            <text class="wordmark" x="146" y="90">INFORMATICS</text>
+          </svg></div>
+          <div class="dark"><svg class="lockup" viewBox="0 0 480 100" overflow="visible" role="img" aria-label="Harvard Informatics">
+            <use href="#lineage-right" x="0" y="0" width="100" height="100"/>
+            <rect class="ink" x="122" y="6" width="3" height="88"/>
+            <text class="wordmark" x="146" y="43">HARVARD</text>
+            <text class="wordmark" x="146" y="90">INFORMATICS</text>
+          </svg></div>
+        </div></div>
+    </div>
+  </section>
+
+  <!-- ===================== Shield + Lineage, for the site header ===================== -->
+  <section class="concept">
+    <h2>Shield + Lineage <span>for the header of every page</span></h2>
+    <p>
+      The Harvard shield and the right-facing Lineage mark side by side, split by a thin rule. The
+      header mockups use the site's real header color (#1e1e1e), title and tabs. Material shows the
+      header logo 24px tall by default, and one line of CSS can raise it to 32px, which still fits
+      the 48px header. The site title supplies the name, so the logo itself has no wordmark.
+    </p>
+    <div class="tiles">
+      <div class="tile wide"><span class="label">Lockup</span>
+        <div class="lockups">
+          <div><svg class="lockup" style="max-width:280px" viewBox="0 0 226 100" role="img" aria-label="Harvard shield and FAS Informatics mark"><use href="#shield-lineage"/></svg></div>
+          <div class="dark"><svg class="lockup" style="max-width:280px" viewBox="0 0 226 100" role="img" aria-label="Harvard shield and FAS Informatics mark"><use href="#shield-lineage"/></svg></div>
+        </div></div>
+      <div class="tile wide"><span class="label">Header mockups</span>
+        <div class="hdr-list">
+          <figure>
+            <figcaption>Today: shield only (24px)</figcaption>
+            <div class="hdr-wrap">
+              <div class="hdr">
+                <img src="../../docs/img/fasifx/fas-shield-logo.png" width="20" height="24" alt="Harvard shield">
+                <span class="hdr-title">Harvard FAS Informatics Group</span>
+                <span class="hdr-search">Search</span>
+              </div>
+              <div class="hdr-tabs"><span class="on">About</span><span>Events &amp; Workshops</span><span>Research &amp; Publications</span><span>Software</span><span>Resources</span><span>FAQ</span><span>Contact Us</span></div>
+            </div>
+          </figure>
+          <figure>
+            <figcaption>Shield + Lineage at the default logo height (24px)</figcaption>
+            <div class="hdr-wrap">
+              <div class="hdr">
+                <svg viewBox="0 0 226 100" width="54" height="24" role="img" aria-label="Harvard shield and FAS Informatics mark"><use href="#shield-lineage"/></svg>
+                <span class="hdr-title">Harvard FAS Informatics Group</span>
+                <span class="hdr-search">Search</span>
+              </div>
+              <div class="hdr-tabs"><span class="on">About</span><span>Events &amp; Workshops</span><span>Research &amp; Publications</span><span>Software</span><span>Resources</span><span>FAQ</span><span>Contact Us</span></div>
+            </div>
+          </figure>
+          <figure>
+            <figcaption>Shield + Lineage enlarged to 32px</figcaption>
+            <div class="hdr-wrap">
+              <div class="hdr">
+                <svg viewBox="0 0 226 100" width="72" height="32" role="img" aria-label="Harvard shield and FAS Informatics mark"><use href="#shield-lineage"/></svg>
+                <span class="hdr-title">Harvard FAS Informatics Group</span>
+                <span class="hdr-search">Search</span>
+              </div>
+              <div class="hdr-tabs"><span class="on">About</span><span>Events &amp; Workshops</span><span>Research &amp; Publications</span><span>Software</span><span>Resources</span><span>FAQ</span><span>Contact Us</span></div>
+            </div>
+          </figure>
+          <figure>
+            <figcaption>Shield + Lineage at 32px, with the tree in white instead of crimson</figcaption>
+            <div class="hdr-wrap">
+              <div class="hdr mono">
+                <svg viewBox="0 0 226 100" width="72" height="32" role="img" aria-label="Harvard shield and FAS Informatics mark"><use href="#shield-lineage"/></svg>
+                <span class="hdr-title">Harvard FAS Informatics Group</span>
+                <span class="hdr-search">Search</span>
+              </div>
+              <div class="hdr-tabs"><span class="on">About</span><span>Events &amp; Workshops</span><span>Research &amp; Publications</span><span>Software</span><span>Resources</span><span>FAQ</span><span>Contact Us</span></div>
+            </div>
+          </figure>
+        </div></div>
+    </div>
+  </section>
+
+  <h2 class="round">Round 1</h2>
+
+  <!-- ===================== 1. Lineage ===================== -->
+  <section class="concept">
+    <h2>1. Lineage <span>bars on a phylogeny</span></h2>
+    <p>
+      Keeps the three blocks from the current logo, flattened, and stands them on a small tree, like the
+      trait bar plots drawn at the tips of a phylogeny in comparative-genomics figures. Says
+      “evolution + data” and fits your work across the tree of life. Closest to the current logo.
+    </p>
+    <div class="tiles">
+      <div class="tile"><span class="label">Light</span>
+        <svg viewBox="0 0 100 100" width="140" height="140"><use href="#lineage"/></svg></div>
+      <div class="tile dark"><span class="label">Dark</span>
+        <svg viewBox="0 0 100 100" width="140" height="140"><use href="#lineage"/></svg></div>
+      <div class="tile"><span class="label">Small sizes</span>
+        <div class="sizes">
+          <figure><svg viewBox="0 0 100 100" width="64" height="64"><use href="#lineage"/></svg>64</figure>
+          <figure><svg viewBox="0 0 100 100" width="32" height="32"><use href="#lineage"/></svg>32</figure>
+          <figure><svg viewBox="0 0 100 100" width="16" height="16"><use href="#lineage"/></svg>16</figure>
+        </div></div>
+      <div class="tile wide"><span class="label">Lockup</span>
+        <div class="lockups">
+          <div><svg class="lockup" viewBox="0 0 480 100" overflow="visible" role="img" aria-label="Harvard Informatics">
+            <use href="#lineage" x="0" y="0" width="100" height="100"/>
+            <rect class="ink" x="122" y="6" width="3" height="88"/>
+            <text class="wordmark" x="146" y="43">HARVARD</text>
+            <text class="wordmark" x="146" y="90">INFORMATICS</text>
+          </svg></div>
+          <div class="dark"><svg class="lockup" viewBox="0 0 480 100" overflow="visible" role="img" aria-label="Harvard Informatics">
+            <use href="#lineage" x="0" y="0" width="100" height="100"/>
+            <rect class="ink" x="122" y="6" width="3" height="88"/>
+            <text class="wordmark" x="146" y="43">HARVARD</text>
+            <text class="wordmark" x="146" y="90">INFORMATICS</text>
+          </svg></div>
+        </div></div>
+    </div>
+  </section>
+
+  <!-- ===================== 2. Base-pair H ===================== -->
+  <section class="concept">
+    <h2>2. Base-pair H <span>the H as an unwound DNA ladder</span></h2>
+    <p>
+      Two backbones joined by base-pair rungs, with the two halves of each rung in different shades of
+      crimson for the paired bases. It reads as a letter first and DNA second, which avoids the overused
+      twisted helix. The simplest of the four and the most legible at favicon size.
+    </p>
+    <div class="tiles">
+      <div class="tile"><span class="label">Light</span>
+        <svg viewBox="0 0 100 100" width="140" height="140"><use href="#ladder"/></svg></div>
+      <div class="tile dark"><span class="label">Dark</span>
+        <svg viewBox="0 0 100 100" width="140" height="140"><use href="#ladder"/></svg></div>
+      <div class="tile"><span class="label">Small sizes</span>
+        <div class="sizes">
+          <figure><svg viewBox="0 0 100 100" width="64" height="64"><use href="#ladder"/></svg>64</figure>
+          <figure><svg viewBox="0 0 100 100" width="32" height="32"><use href="#ladder"/></svg>32</figure>
+          <figure><svg viewBox="0 0 100 100" width="16" height="16"><use href="#ladder"/></svg>16</figure>
+        </div></div>
+      <div class="tile wide"><span class="label">Lockup</span>
+        <div class="lockups">
+          <div><svg class="lockup" viewBox="0 0 480 100" overflow="visible" role="img" aria-label="Harvard Informatics">
+            <use href="#ladder" x="0" y="0" width="100" height="100"/>
+            <rect class="ink" x="122" y="6" width="3" height="88"/>
+            <text class="wordmark" x="146" y="43">HARVARD</text>
+            <text class="wordmark" x="146" y="90">INFORMATICS</text>
+          </svg></div>
+          <div class="dark"><svg class="lockup" viewBox="0 0 480 100" overflow="visible" role="img" aria-label="Harvard Informatics">
+            <use href="#ladder" x="0" y="0" width="100" height="100"/>
+            <rect class="ink" x="122" y="6" width="3" height="88"/>
+            <text class="wordmark" x="146" y="43">HARVARD</text>
+            <text class="wordmark" x="146" y="90">INFORMATICS</text>
+          </svg></div>
+        </div></div>
+    </div>
+  </section>
+
+  <!-- ===================== 3. Heatmap H ===================== -->
+  <section class="concept">
+    <h2>3. Heatmap H <span>an H in an expression matrix</span></h2>
+    <p>
+      Strong cells in a 5×5 grid spell the H, and faint cells are background signal. It suggests
+      RNA-seq and single-cell data while also looking like pixels and computing. The icon is all
+      crimson, so the black wordmark balances it.
+    </p>
+    <div class="tiles">
+      <div class="tile"><span class="label">Light</span>
+        <svg viewBox="0 0 100 100" width="140" height="140"><use href="#heatmap"/></svg></div>
+      <div class="tile dark"><span class="label">Dark</span>
+        <svg viewBox="0 0 100 100" width="140" height="140"><use href="#heatmap"/></svg></div>
+      <div class="tile"><span class="label">Small sizes</span>
+        <div class="sizes">
+          <figure><svg viewBox="0 0 100 100" width="64" height="64"><use href="#heatmap"/></svg>64</figure>
+          <figure><svg viewBox="0 0 100 100" width="32" height="32"><use href="#heatmap"/></svg>32</figure>
+          <figure><svg viewBox="0 0 100 100" width="16" height="16"><use href="#heatmap"/></svg>16</figure>
+        </div></div>
+      <div class="tile wide"><span class="label">Lockup</span>
+        <div class="lockups">
+          <div><svg class="lockup" viewBox="0 0 480 100" overflow="visible" role="img" aria-label="Harvard Informatics">
+            <use href="#heatmap" x="0" y="0" width="100" height="100"/>
+            <rect class="ink" x="122" y="6" width="3" height="88"/>
+            <text class="wordmark" x="146" y="43">HARVARD</text>
+            <text class="wordmark" x="146" y="90">INFORMATICS</text>
+          </svg></div>
+          <div class="dark"><svg class="lockup" viewBox="0 0 480 100" overflow="visible" role="img" aria-label="Harvard Informatics">
+            <use href="#heatmap" x="0" y="0" width="100" height="100"/>
+            <rect class="ink" x="122" y="6" width="3" height="88"/>
+            <text class="wordmark" x="146" y="43">HARVARD</text>
+            <text class="wordmark" x="146" y="90">INFORMATICS</text>
+          </svg></div>
+        </div></div>
+    </div>
+  </section>
+
+  <!-- ===================== 4. Pileup H ===================== -->
+  <section class="concept">
+    <h2>4. Pileup H <span>an H built from aligned reads</span></h2>
+    <p>
+      Staggered sequencing reads form the H, as in a genome browser. A crimson column marks a variant
+      where every read carries the alternate base. This is the most specifically genomic of the four
+      (alignment, variant calling, population genomics), but also the busiest at small sizes.
+    </p>
+    <div class="tiles">
+      <div class="tile"><span class="label">Light</span>
+        <svg viewBox="0 0 100 100" width="140" height="140"><use href="#pileup"/></svg></div>
+      <div class="tile dark"><span class="label">Dark</span>
+        <svg viewBox="0 0 100 100" width="140" height="140"><use href="#pileup"/></svg></div>
+      <div class="tile"><span class="label">Small sizes</span>
+        <div class="sizes">
+          <figure><svg viewBox="0 0 100 100" width="64" height="64"><use href="#pileup"/></svg>64</figure>
+          <figure><svg viewBox="0 0 100 100" width="32" height="32"><use href="#pileup"/></svg>32</figure>
+          <figure><svg viewBox="0 0 100 100" width="16" height="16"><use href="#pileup"/></svg>16</figure>
+        </div></div>
+      <div class="tile wide"><span class="label">Lockup</span>
+        <div class="lockups">
+          <div><svg class="lockup" viewBox="0 0 480 100" overflow="visible" role="img" aria-label="Harvard Informatics">
+            <use href="#pileup" x="0" y="0" width="100" height="100"/>
+            <rect class="ink" x="122" y="6" width="3" height="88"/>
+            <text class="wordmark" x="146" y="43">HARVARD</text>
+            <text class="wordmark" x="146" y="90">INFORMATICS</text>
+          </svg></div>
+          <div class="dark"><svg class="lockup" viewBox="0 0 480 100" overflow="visible" role="img" aria-label="Harvard Informatics">
+            <use href="#pileup" x="0" y="0" width="100" height="100"/>
+            <rect class="ink" x="122" y="6" width="3" height="88"/>
+            <text class="wordmark" x="146" y="43">HARVARD</text>
+            <text class="wordmark" x="146" y="90">INFORMATICS</text>
+          </svg></div>
+        </div></div>
+    </div>
+  </section>
+
+  <h2 class="round">Round 2 – no letterforms</h2>
+
+  <!-- ===================== 5. Ring ===================== -->
+  <section class="concept">
+    <h2>5. Ring <span>a circular tree with bars</span></h2>
+    <p>
+      A sibling of Lineage: the same “tree + data bars” idea, drawn as a circular phylogeny, the
+      layout often used for trees with many species. A round mark also works well as a profile picture
+      (GitHub, Slack) and as a favicon.
+    </p>
+    <div class="tiles">
+      <div class="tile"><span class="label">Light</span>
+        <svg viewBox="0 0 100 100" width="140" height="140"><use href="#ring"/></svg></div>
+      <div class="tile dark"><span class="label">Dark</span>
+        <svg viewBox="0 0 100 100" width="140" height="140"><use href="#ring"/></svg></div>
+      <div class="tile"><span class="label">Small sizes</span>
+        <div class="sizes">
+          <figure><svg viewBox="0 0 100 100" width="64" height="64"><use href="#ring"/></svg>64</figure>
+          <figure><svg viewBox="0 0 100 100" width="32" height="32"><use href="#ring"/></svg>32</figure>
+          <figure><svg viewBox="0 0 100 100" width="16" height="16"><use href="#ring"/></svg>16</figure>
+        </div></div>
+      <div class="tile wide"><span class="label">Lockup</span>
+        <div class="lockups">
+          <div><svg class="lockup" viewBox="0 0 480 100" overflow="visible" role="img" aria-label="Harvard Informatics">
+            <use href="#ring" x="0" y="0" width="100" height="100"/>
+            <rect class="ink" x="122" y="6" width="3" height="88"/>
+            <text class="wordmark" x="146" y="43">HARVARD</text>
+            <text class="wordmark" x="146" y="90">INFORMATICS</text>
+          </svg></div>
+          <div class="dark"><svg class="lockup" viewBox="0 0 480 100" overflow="visible" role="img" aria-label="Harvard Informatics">
+            <use href="#ring" x="0" y="0" width="100" height="100"/>
+            <rect class="ink" x="122" y="6" width="3" height="88"/>
+            <text class="wordmark" x="146" y="43">HARVARD</text>
+            <text class="wordmark" x="146" y="90">INFORMATICS</text>
+          </svg></div>
+        </div></div>
+    </div>
+  </section>
+
+  <!-- ===================== 6. Synteny ===================== -->
+  <section class="concept">
+    <h2>6. Synteny <span>chromosomes joined by alignment ribbons</span></h2>
+    <p>
+      Two chromosomes with ribbons connecting matching blocks, as in a synteny plot or a whole-genome
+      alignment (Cactus). Two of the blocks have swapped places, so their ribbons cross. Says
+      comparative genomics, with a strong, simple shape.
+    </p>
+    <div class="tiles">
+      <div class="tile"><span class="label">Light</span>
+        <svg viewBox="0 0 100 100" width="140" height="140"><use href="#synteny"/></svg></div>
+      <div class="tile dark"><span class="label">Dark</span>
+        <svg viewBox="0 0 100 100" width="140" height="140"><use href="#synteny"/></svg></div>
+      <div class="tile"><span class="label">Small sizes</span>
+        <div class="sizes">
+          <figure><svg viewBox="0 0 100 100" width="64" height="64"><use href="#synteny"/></svg>64</figure>
+          <figure><svg viewBox="0 0 100 100" width="32" height="32"><use href="#synteny"/></svg>32</figure>
+          <figure><svg viewBox="0 0 100 100" width="16" height="16"><use href="#synteny"/></svg>16</figure>
+        </div></div>
+      <div class="tile wide"><span class="label">Lockup</span>
+        <div class="lockups">
+          <div><svg class="lockup" viewBox="0 0 480 100" overflow="visible" role="img" aria-label="Harvard Informatics">
+            <use href="#synteny" x="0" y="0" width="100" height="100"/>
+            <rect class="ink" x="122" y="6" width="3" height="88"/>
+            <text class="wordmark" x="146" y="43">HARVARD</text>
+            <text class="wordmark" x="146" y="90">INFORMATICS</text>
+          </svg></div>
+          <div class="dark"><svg class="lockup" viewBox="0 0 480 100" overflow="visible" role="img" aria-label="Harvard Informatics">
+            <use href="#synteny" x="0" y="0" width="100" height="100"/>
+            <rect class="ink" x="122" y="6" width="3" height="88"/>
+            <text class="wordmark" x="146" y="43">HARVARD</text>
+            <text class="wordmark" x="146" y="90">INFORMATICS</text>
+          </svg></div>
+        </div></div>
+    </div>
+  </section>
+
+  <!-- ===================== 7. Peak ===================== -->
+  <section class="concept">
+    <h2>7. Peak <span>a genome scan</span></h2>
+    <p>
+      A Manhattan-style plot: dots along the genome in alternating shades by chromosome, with one peak
+      rising past a dashed significance line in crimson. Says population genomics and finding the signal
+      in the data. Dots get busy at small sizes.
+    </p>
+    <div class="tiles">
+      <div class="tile"><span class="label">Light</span>
+        <svg viewBox="0 0 100 100" width="140" height="140"><use href="#peak"/></svg></div>
+      <div class="tile dark"><span class="label">Dark</span>
+        <svg viewBox="0 0 100 100" width="140" height="140"><use href="#peak"/></svg></div>
+      <div class="tile"><span class="label">Small sizes</span>
+        <div class="sizes">
+          <figure><svg viewBox="0 0 100 100" width="64" height="64"><use href="#peak"/></svg>64</figure>
+          <figure><svg viewBox="0 0 100 100" width="32" height="32"><use href="#peak"/></svg>32</figure>
+          <figure><svg viewBox="0 0 100 100" width="16" height="16"><use href="#peak"/></svg>16</figure>
+        </div></div>
+      <div class="tile wide"><span class="label">Lockup</span>
+        <div class="lockups">
+          <div><svg class="lockup" viewBox="0 0 480 100" overflow="visible" role="img" aria-label="Harvard Informatics">
+            <use href="#peak" x="0" y="0" width="100" height="100"/>
+            <rect class="ink" x="122" y="6" width="3" height="88"/>
+            <text class="wordmark" x="146" y="43">HARVARD</text>
+            <text class="wordmark" x="146" y="90">INFORMATICS</text>
+          </svg></div>
+          <div class="dark"><svg class="lockup" viewBox="0 0 480 100" overflow="visible" role="img" aria-label="Harvard Informatics">
+            <use href="#peak" x="0" y="0" width="100" height="100"/>
+            <rect class="ink" x="122" y="6" width="3" height="88"/>
+            <text class="wordmark" x="146" y="43">HARVARD</text>
+            <text class="wordmark" x="146" y="90">INFORMATICS</text>
+          </svg></div>
+        </div></div>
+    </div>
+  </section>
+
+  <!-- ===================== 8. Contact map ===================== -->
+  <section class="concept">
+    <h2>8. Contact map <span>a Hi-C map with domains</span></h2>
+    <p>
+      The triangle of a Hi-C contact map, with darker domains (TADs) along the diagonal and a loop at one
+      corner, sitting on a chromosome split into three pieces (a nod to the three blocks). Geometric and
+      unusual; says genome assembly and 3D genome structure.
+    </p>
+    <div class="tiles">
+      <div class="tile"><span class="label">Light</span>
+        <svg viewBox="0 0 100 100" width="140" height="140"><use href="#contact"/></svg></div>
+      <div class="tile dark"><span class="label">Dark</span>
+        <svg viewBox="0 0 100 100" width="140" height="140"><use href="#contact"/></svg></div>
+      <div class="tile"><span class="label">Small sizes</span>
+        <div class="sizes">
+          <figure><svg viewBox="0 0 100 100" width="64" height="64"><use href="#contact"/></svg>64</figure>
+          <figure><svg viewBox="0 0 100 100" width="32" height="32"><use href="#contact"/></svg>32</figure>
+          <figure><svg viewBox="0 0 100 100" width="16" height="16"><use href="#contact"/></svg>16</figure>
+        </div></div>
+      <div class="tile wide"><span class="label">Lockup</span>
+        <div class="lockups">
+          <div><svg class="lockup" viewBox="0 0 480 100" overflow="visible" role="img" aria-label="Harvard Informatics">
+            <use href="#contact" x="0" y="0" width="100" height="100"/>
+            <rect class="ink" x="122" y="6" width="3" height="88"/>
+            <text class="wordmark" x="146" y="43">HARVARD</text>
+            <text class="wordmark" x="146" y="90">INFORMATICS</text>
+          </svg></div>
+          <div class="dark"><svg class="lockup" viewBox="0 0 480 100" overflow="visible" role="img" aria-label="Harvard Informatics">
+            <use href="#contact" x="0" y="0" width="100" height="100"/>
+            <rect class="ink" x="122" y="6" width="3" height="88"/>
+            <text class="wordmark" x="146" y="43">HARVARD</text>
+            <text class="wordmark" x="146" y="90">INFORMATICS</text>
+          </svg></div>
+        </div></div>
+    </div>
+  </section>
+
+  <!-- ===================== 9. Clusters ===================== -->
+  <section class="concept">
+    <h2>9. Clusters <span>single-cell groups, as in a UMAP</span></h2>
+    <p>
+      Three clusters of cells, like a UMAP of single-cell RNA-seq data, with two large clusters and one
+      small one echoing the three blocks of the current logo. Simple and friendly, but dot clusters are
+      common in data-science branding, so it's the least distinctive of these.
+    </p>
+    <div class="tiles">
+      <div class="tile"><span class="label">Light</span>
+        <svg viewBox="0 0 100 100" width="140" height="140"><use href="#clusters"/></svg></div>
+      <div class="tile dark"><span class="label">Dark</span>
+        <svg viewBox="0 0 100 100" width="140" height="140"><use href="#clusters"/></svg></div>
+      <div class="tile"><span class="label">Small sizes</span>
+        <div class="sizes">
+          <figure><svg viewBox="0 0 100 100" width="64" height="64"><use href="#clusters"/></svg>64</figure>
+          <figure><svg viewBox="0 0 100 100" width="32" height="32"><use href="#clusters"/></svg>32</figure>
+          <figure><svg viewBox="0 0 100 100" width="16" height="16"><use href="#clusters"/></svg>16</figure>
+        </div></div>
+      <div class="tile wide"><span class="label">Lockup</span>
+        <div class="lockups">
+          <div><svg class="lockup" viewBox="0 0 480 100" overflow="visible" role="img" aria-label="Harvard Informatics">
+            <use href="#clusters" x="0" y="0" width="100" height="100"/>
+            <rect class="ink" x="122" y="6" width="3" height="88"/>
+            <text class="wordmark" x="146" y="43">HARVARD</text>
+            <text class="wordmark" x="146" y="90">INFORMATICS</text>
+          </svg></div>
+          <div class="dark"><svg class="lockup" viewBox="0 0 480 100" overflow="visible" role="img" aria-label="Harvard Informatics">
+            <use href="#clusters" x="0" y="0" width="100" height="100"/>
+            <rect class="ink" x="122" y="6" width="3" height="88"/>
+            <text class="wordmark" x="146" y="43">HARVARD</text>
+            <text class="wordmark" x="146" y="90">INFORMATICS</text>
+          </svg></div>
+        </div></div>
+    </div>
+  </section>
+
+  <h2 class="round">Reference</h2>
+
+  <!-- ===================== Current, for reference ===================== -->
+  <section class="concept">
+    <h2>Current logo <span>for comparison</span></h2>
+    <p>The existing mark at the same sizes.</p>
+    <div class="tiles">
+      <div class="tile"><span class="label">Light</span>
+        <img src="../../docs/img/fasifx/fas-info-logo-old.png" width="140" height="140" alt="Current logo"></div>
+      <div class="tile"><span class="label">Small sizes</span>
+        <div class="sizes">
+          <figure><img src="../../docs/img/fasifx/fas-info-logo-old.png" width="64" height="64" alt="">64</figure>
+          <figure><img src="../../docs/img/fasifx/fas-info-logo-old.png" width="32" height="32" alt="">32</figure>
+          <figure><img src="../../docs/img/fasifx/fas-info-logo-old.png" width="16" height="16" alt="">16</figure>
+        </div></div>
+      <div class="tile wide"><span class="label">Lockup</span>
+        <img src="../../docs/img/fasifx/harvard-informatics-banner.png" style="max-width:400px;width:100%;height:auto" alt="Current Harvard Informatics banner"></div>
+    </div>
+  </section>
+
+  <ul class="notes">
+    <li>The crimson is #A51C30, the same as the site. On dark backgrounds a lighter tint (#E0566B) keeps it visible.</li>
+    <li>The wordmark uses whatever bold sans-serif your computer has (Montserrat, Avenir Next or Segoe UI). It's a placeholder, and the final typeface is a separate decision.</li>
+    <li>Each icon is an inline SVG <code>&lt;symbol&gt;</code> on a 100×100 grid near the top of this file, so you can copy it out as a standalone SVG.</li>
+  </ul>
+</main>
+</body>
+</html>
