@@ -49,9 +49,7 @@ To schedule a consult or view info about office hours and our Slack channel, ple
 
 [Contact us :material-arrow-right:](contact/index.md){ .md-button .md-button--primary .centered }
 
-And here is a sampling of some topics of recent consults:
-
-!!! success "Recent FAS Informatics Consults"
+??? success "Click see a samlping of some recent FAS Informatics Consults"
 
     **Consultee**: A grad student in the [Neafsey lab :octicons-link-external-24:](https://hsph.harvard.edu/research/neafsey-lab/){:target="_blank"} ([HSPH :octicons-link-external-24:](https://hsph.harvard.edu/){:target="_blank"})
 
