@@ -17,9 +17,9 @@ The FAS Informatics Group creates and hosts events such as workshops, short trai
 
 #### Introduction to single-cell RNA-seq
 
-*Part 1: December 8, 2026 10 PM - 11 AM*
+*Part 1: December 8, 2026 10 AM - 11 AM*
 
-*Part 2: December 15, 2026 10 PM - 11 AM*
+*Part 2: December 15, 2026 10 AM - 11 AM*
 
 This 2 part training will introduce students to the basics of single-cell RNA-seq analysis. In the first session, we'll go over basic quality control of scRNA data. In the second session, we'll go over some downstream analysis of scRNA data.
 
