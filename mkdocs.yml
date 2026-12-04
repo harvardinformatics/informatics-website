@@ -78,8 +78,18 @@ theme:
     - announce.dismiss
   language: en
   favicon: img/fasifx/Icon_bw.png 
-  # logo: img/fasifx/harvard-shield-lineage-header.svg
-  logo: img/fasifx/fas-shield-logo.png   # previous header logo (shield only)
+  logo: img/fasifx/harvard-shield-clustered-square-flush-black-header.svg   # test: shield + 3d square, flush solid black backdrop (A2)
+  # logo: img/fasifx/harvard-shield-clustered-square-flush-333-header.svg   # test: shield + 3d square, flush 85% backdrop in lighter #333333 (A2)
+  # logo: img/fasifx/harvard-shield-clustered-square-flush-header.svg   # test: shield + 3d square, flush 85% dark backdrop (A2)
+  # logo: img/fasifx/harvard-shield-clustered-square-badge-header.svg   # test: shield + 3d square, light badge (E)
+  # logo: img/fasifx/harvard-shield-clustered-square-tile-header.svg   # test: shield + 3d square, light tile (D)
+  # logo: img/fasifx/harvard-shield-clustered-square-bd-header.svg   # test: shield + 3d square, tight 85% dark backdrop (A)
+  # logo: img/fasifx/harvard-shield-clustered-square-header.svg   # test: shield + 3d square, no backdrop
+  # logo: img/fasifx/harvard-shield-clustered-header.svg   # test: shield + 3d (6 x 5 heatmap)
+  # logo: img/fasifx/harvard-shield-dendro-header-v2.svg   # test: shield + 3i, dark-mode colors (scheme A)
+  # logo: img/fasifx/harvard-shield-dendro-header.svg   # test: shield + 3i, standard crimson
+  # logo: img/fasifx/harvard-shield-lineage-header.svg   # test: shield + Lineage (1b)
+  # logo: img/fasifx/fas-shield-logo.png   # previous header logo (shield only)
   palette:
     scheme: default
     primary: custom

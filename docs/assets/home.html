@@ -33,17 +33,25 @@
     }
 
     /* TEST: logo lockup in the home banner, shown in place of the tagline */
-    /* .banner-lockup {
+    .banner-lockup {
         display: flex;
         align-items: center;
         gap: 1.2rem;
         margin-bottom: 1rem;
         color: #ffffff;
+        /* filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.6)); */
+    }
+    /* shadow on the text and rule only, not on the mark */
+    .banner-lockup-rule,
+    .banner-lockup-text {
         filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.6));
     }
     .banner-lockup-icon {
         height: 3rem;
         width: auto;
+    }
+    .banner-lockup-icon.tile {
+        height: calc(3rem * 84 / 78); /* the tile images are 84 units tall, the others 78; keeps the heatmap the same size */
     }
     .banner-lockup-rule {
         align-self: stretch;
@@ -59,8 +67,9 @@
     @media (max-width: 600px) {
         .banner-lockup { gap: 0.8rem; }
         .banner-lockup-icon { height: 2.2rem; }
+        .banner-lockup-icon.tile { height: calc(2.2rem * 84 / 78); }
         .banner-lockup-text { font-size: 1.15rem; }
-    } */
+    }
     /* END TEST */
 
 </style>
@@ -75,14 +84,25 @@
 
                 <div class="col-8-24 banner-content">
                     <!-- TEST: logo lockup in place of the tagline -->
-                    <!-- <div class="banner-lockup" role="img" aria-label="Harvard Informatics">
-                        <img class="banner-lockup-icon" src="{{ 'img/fasifx/lineage-right-dark.svg' | url }}" alt="" draggable="false">
+                    <div class="banner-lockup" role="img" aria-label="Harvard Informatics">
+                        <!-- <img class="banner-lockup-icon" src="{{ 'img/fasifx/lineage-right-dark.svg' | url }}" alt="" draggable="false"> -->
+                        <!-- <img class="banner-lockup-icon" src="{{ 'img/fasifx/dendro-blocks-dark.svg' | url }}" alt="" draggable="false"> -->
+                        <!-- <img class="banner-lockup-icon" src="{{ 'img/fasifx/dendro-blocks-dark-v2.svg' | url }}" alt="" draggable="false"> -->
+                        <!-- <img class="banner-lockup-icon" src="{{ 'img/fasifx/clustered-dark.svg' | url }}" alt="" draggable="false"> -->
+                        <!-- <img class="banner-lockup-icon" src="{{ 'img/fasifx/clustered-square-dark.svg' | url }}" alt="" draggable="false"> -->
+                        <!-- <img class="banner-lockup-icon" src="{{ 'img/fasifx/clustered-square-bd-dark.svg' | url }}" alt="" draggable="false"> -->
+                        <!-- <img class="banner-lockup-icon" src="{{ 'img/fasifx/clustered-square-flush-dark.svg' | url }}" alt="" draggable="false"> -->
+                        <!-- <img class="banner-lockup-icon" src="{{ 'img/fasifx/clustered-square-flush-333-dark.svg' | url }}" alt="" draggable="false"> -->
+                        <img class="banner-lockup-icon" src="{{ 'img/fasifx/clustered-square-flush-black-dark.svg' | url }}" alt="" draggable="false">
+                        <!-- <img class="banner-lockup-icon tile" src="{{ 'img/fasifx/clustered-square-tile-dark.svg' | url }}" alt="" draggable="false"> -->
+                        <!-- <img class="banner-lockup-icon tile" src="{{ 'img/fasifx/clustered-square-badge-dark.svg' | url }}" alt="" draggable="false"> -->
+                        <!-- to try the light badge: comment out the clustered-square-flush-black-dark line, uncomment the badge line, and use the badge logo line in mkdocs.yml -->
                         <span class="banner-lockup-rule"></span>
                         <span class="banner-lockup-text">HARVARD<br/>INFORMATICS</span>
-                    </div> -->
+                    </div>
                     <!-- END TEST -->
                     <div class="banner-title md-typeset">
-                        <span class="home-tagline">{{ config.extra.home_tagline }}</span><br/>
+                        <!-- <span class="home-tagline">{{ config.extra.home_tagline }}</span><br/> -->
                         {{ config.extra.home_description }}
                     </div>
 
