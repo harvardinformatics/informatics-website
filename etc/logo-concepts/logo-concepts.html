@@ -187,6 +187,13 @@
   .r12-shade { fill: var(--r12-shade, #1E1E1E); fill-opacity: var(--r12-shade-op, 0.85); }
   .r12-swatch { display: inline-block; width: 14px; height: 14px; border-radius: 3px; border: 1px solid var(--line); }
 
+  /* Round 13: letters at the tree tips */
+  .tip-letter {
+    fill: currentColor;
+    font-family: "Cascadia Mono", "Cascadia Code", Consolas, "Roboto Mono", Menlo, monospace;
+    font-weight: 700; font-size: 12px; text-anchor: middle;
+  }
+
 </style>
 </head>
 <body>
@@ -878,13 +885,160 @@
       <use href="#r12-a2" x="120" y="6" width="126.05" height="88"/>
     </symbol>
 
+    <!-- Round 13: letters at the tree tips. tl-*: page colors; tl-site-*: site colors with the solid black
+         flush backdrop; tl-shield-*: header logos -->
+    <symbol id="tl-fasifx" viewBox="0 0 122 100">
+      <path class="tree" style="stroke: currentColor; stroke-width: 3.5" d="M4 43.75 H10 M10 25 V62.5 M10 25 H24 M24 18.75 V31.25 M24 18.75 H33 M24 31.25 H33 M10 62.5 H17 M17 50 V75 M17 50 H27 M17 75 H27 M27 43.75 V56.25 M27 43.75 H33 M27 56.25 H33 M27 68.75 V81.25 M27 68.75 H33 M27 81.25 H33"/>
+      <text class="tip-letter" x="40" y="22.75">F</text>
+      <text class="tip-letter" x="40" y="35.25">A</text>
+      <text class="tip-letter" x="40" y="47.75">S</text>
+      <text class="tip-letter" x="40" y="60.25">I</text>
+      <text class="tip-letter" x="40" y="72.75">F</text>
+      <text class="tip-letter" x="40" y="85.25">X</text>
+      <rect x="46" y="13" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.95"/><rect x="58.5" y="13" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.85"/><rect x="71" y="13" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.55"/><rect x="83.5" y="13" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.15"/><rect x="96" y="13" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.10"/><rect x="108.5" y="13" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.08"/>
+      <rect x="46" y="25.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.85"/><rect x="58.5" y="25.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.95"/><rect x="71" y="25.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.45"/><rect x="83.5" y="25.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.20"/><rect x="96" y="25.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.12"/><rect x="108.5" y="25.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.10"/>
+      <rect x="46" y="38" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.15"/><rect x="58.5" y="38" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.40"/><rect x="71" y="38" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.95"/><rect x="83.5" y="38" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.80"/><rect x="96" y="38" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.30"/><rect x="108.5" y="38" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.20"/>
+      <rect x="46" y="50.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.10"/><rect x="58.5" y="50.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.30"/><rect x="71" y="50.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.85"/><rect x="83.5" y="50.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.95"/><rect x="96" y="50.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.40"/><rect x="108.5" y="50.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.25"/>
+      <rect x="46" y="63" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.12"/><rect x="58.5" y="63" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.10"/><rect x="71" y="63" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.35"/><rect x="83.5" y="63" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.55"/><rect x="96" y="63" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.95"/><rect x="108.5" y="63" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.80"/>
+      <rect x="46" y="75.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.20"/><rect x="58.5" y="75.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.15"/><rect x="71" y="75.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.25"/><rect x="83.5" y="75.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.45"/><rect x="96" y="75.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.85"/><rect x="108.5" y="75.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.95"/>
+    </symbol>
+    <symbol id="tl-site-fasifx" viewBox="1 13 120 74">
+      <rect x="46" y="13" width="74" height="74" rx="1.2" fill="#000000"/>
+      <path fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="square" d="M4 43.75 H10 M10 25 V62.5 M10 25 H24 M24 18.75 V31.25 M24 18.75 H33 M24 31.25 H33 M10 62.5 H17 M17 50 V75 M17 50 H27 M17 75 H27 M27 43.75 V56.25 M27 43.75 H33 M27 56.25 H33 M27 68.75 V81.25 M27 68.75 H33 M27 81.25 H33"/>
+      <text class="tip-letter" style="fill: #FFFFFF" x="40" y="22.75">F</text>
+      <text class="tip-letter" style="fill: #FFFFFF" x="40" y="35.25">A</text>
+      <text class="tip-letter" style="fill: #FFFFFF" x="40" y="47.75">S</text>
+      <text class="tip-letter" style="fill: #FFFFFF" x="40" y="60.25">I</text>
+      <text class="tip-letter" style="fill: #FFFFFF" x="40" y="72.75">F</text>
+      <text class="tip-letter" style="fill: #FFFFFF" x="40" y="85.25">X</text>
+      <rect x="46" y="13" width="11.5" height="11.5" rx="1.2" fill="#C6263E"/><rect x="58.5" y="13" width="11.5" height="11.5" rx="1.2" fill="#B82A3F"/><rect x="71" y="13" width="11.5" height="11.5" rx="1.2" fill="#923543"/><rect x="83.5" y="13" width="11.5" height="11.5" rx="1.2" fill="#5E4448"/><rect x="96" y="13" width="11.5" height="11.5" rx="1.2" fill="#574649"/><rect x="108.5" y="13" width="11.5" height="11.5" rx="1.2" fill="#544749"/>
+      <rect x="46" y="25.5" width="11.5" height="11.5" rx="1.2" fill="#B82A3F"/><rect x="58.5" y="25.5" width="11.5" height="11.5" rx="1.2" fill="#C6263E"/><rect x="71" y="25.5" width="11.5" height="11.5" rx="1.2" fill="#843944"/><rect x="83.5" y="25.5" width="11.5" height="11.5" rx="1.2" fill="#644247"/><rect x="96" y="25.5" width="11.5" height="11.5" rx="1.2" fill="#5A4548"/><rect x="108.5" y="25.5" width="11.5" height="11.5" rx="1.2" fill="#574649"/>
+      <rect x="46" y="38" width="11.5" height="11.5" rx="1.2" fill="#5E4448"/><rect x="58.5" y="38" width="11.5" height="11.5" rx="1.2" fill="#7E3B45"/><rect x="71" y="38" width="11.5" height="11.5" rx="1.2" fill="#C6263E"/><rect x="83.5" y="38" width="11.5" height="11.5" rx="1.2" fill="#B22C40"/><rect x="96" y="38" width="11.5" height="11.5" rx="1.2" fill="#713F46"/><rect x="108.5" y="38" width="11.5" height="11.5" rx="1.2" fill="#644247"/>
+      <rect x="46" y="50.5" width="11.5" height="11.5" rx="1.2" fill="#574649"/><rect x="58.5" y="50.5" width="11.5" height="11.5" rx="1.2" fill="#713F46"/><rect x="71" y="50.5" width="11.5" height="11.5" rx="1.2" fill="#B82A3F"/><rect x="83.5" y="50.5" width="11.5" height="11.5" rx="1.2" fill="#C6263E"/><rect x="96" y="50.5" width="11.5" height="11.5" rx="1.2" fill="#7E3B45"/><rect x="108.5" y="50.5" width="11.5" height="11.5" rx="1.2" fill="#6A4047"/>
+      <rect x="46" y="63" width="11.5" height="11.5" rx="1.2" fill="#5A4548"/><rect x="58.5" y="63" width="11.5" height="11.5" rx="1.2" fill="#574649"/><rect x="71" y="63" width="11.5" height="11.5" rx="1.2" fill="#783D45"/><rect x="83.5" y="63" width="11.5" height="11.5" rx="1.2" fill="#923543"/><rect x="96" y="63" width="11.5" height="11.5" rx="1.2" fill="#C6263E"/><rect x="108.5" y="63" width="11.5" height="11.5" rx="1.2" fill="#B22C40"/>
+      <rect x="46" y="75.5" width="11.5" height="11.5" rx="1.2" fill="#644247"/><rect x="58.5" y="75.5" width="11.5" height="11.5" rx="1.2" fill="#5E4448"/><rect x="71" y="75.5" width="11.5" height="11.5" rx="1.2" fill="#6A4047"/><rect x="83.5" y="75.5" width="11.5" height="11.5" rx="1.2" fill="#843944"/><rect x="96" y="75.5" width="11.5" height="11.5" rx="1.2" fill="#B82A3F"/><rect x="108.5" y="75.5" width="11.5" height="11.5" rx="1.2" fill="#C6263E"/>
+    </symbol>
+    <symbol id="tl-shield-fasifx" viewBox="0 0 266 100">
+      <image href="../../docs/img/fasifx/fas-shield-logo.png" x="0" y="0" width="84" height="100"/>
+      <rect x="100" y="8" width="4" height="84" fill="#FFFFFF" fill-opacity="0.55"/>
+      <use href="#tl-site-fasifx" x="120" y="6" width="142.70" height="88"/>
+    </symbol>
+    <symbol id="tl-fasbio" viewBox="0 0 122 100">
+      <path class="tree" style="stroke: currentColor; stroke-width: 3.5" d="M4 43.75 H10 M10 25 V62.5 M10 25 H24 M24 18.75 V31.25 M24 18.75 H33 M24 31.25 H33 M10 62.5 H17 M17 50 V75 M17 50 H27 M17 75 H27 M27 43.75 V56.25 M27 43.75 H33 M27 56.25 H33 M27 68.75 V81.25 M27 68.75 H33 M27 81.25 H33"/>
+      <text class="tip-letter" x="40" y="22.75">F</text>
+      <text class="tip-letter" x="40" y="35.25">A</text>
+      <text class="tip-letter" x="40" y="47.75">S</text>
+      <text class="tip-letter" x="40" y="60.25">B</text>
+      <text class="tip-letter" x="40" y="72.75">I</text>
+      <text class="tip-letter" x="40" y="85.25">O</text>
+      <rect x="46" y="13" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.95"/><rect x="58.5" y="13" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.85"/><rect x="71" y="13" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.55"/><rect x="83.5" y="13" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.15"/><rect x="96" y="13" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.10"/><rect x="108.5" y="13" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.08"/>
+      <rect x="46" y="25.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.85"/><rect x="58.5" y="25.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.95"/><rect x="71" y="25.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.45"/><rect x="83.5" y="25.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.20"/><rect x="96" y="25.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.12"/><rect x="108.5" y="25.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.10"/>
+      <rect x="46" y="38" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.15"/><rect x="58.5" y="38" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.40"/><rect x="71" y="38" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.95"/><rect x="83.5" y="38" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.80"/><rect x="96" y="38" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.30"/><rect x="108.5" y="38" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.20"/>
+      <rect x="46" y="50.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.10"/><rect x="58.5" y="50.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.30"/><rect x="71" y="50.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.85"/><rect x="83.5" y="50.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.95"/><rect x="96" y="50.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.40"/><rect x="108.5" y="50.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.25"/>
+      <rect x="46" y="63" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.12"/><rect x="58.5" y="63" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.10"/><rect x="71" y="63" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.35"/><rect x="83.5" y="63" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.55"/><rect x="96" y="63" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.95"/><rect x="108.5" y="63" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.80"/>
+      <rect x="46" y="75.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.20"/><rect x="58.5" y="75.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.15"/><rect x="71" y="75.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.25"/><rect x="83.5" y="75.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.45"/><rect x="96" y="75.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.85"/><rect x="108.5" y="75.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.95"/>
+    </symbol>
+    <symbol id="tl-site-fasbio" viewBox="1 13 120 74">
+      <rect x="46" y="13" width="74" height="74" rx="1.2" fill="#000000"/>
+      <path fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="square" d="M4 43.75 H10 M10 25 V62.5 M10 25 H24 M24 18.75 V31.25 M24 18.75 H33 M24 31.25 H33 M10 62.5 H17 M17 50 V75 M17 50 H27 M17 75 H27 M27 43.75 V56.25 M27 43.75 H33 M27 56.25 H33 M27 68.75 V81.25 M27 68.75 H33 M27 81.25 H33"/>
+      <text class="tip-letter" style="fill: #FFFFFF" x="40" y="22.75">F</text>
+      <text class="tip-letter" style="fill: #FFFFFF" x="40" y="35.25">A</text>
+      <text class="tip-letter" style="fill: #FFFFFF" x="40" y="47.75">S</text>
+      <text class="tip-letter" style="fill: #FFFFFF" x="40" y="60.25">B</text>
+      <text class="tip-letter" style="fill: #FFFFFF" x="40" y="72.75">I</text>
+      <text class="tip-letter" style="fill: #FFFFFF" x="40" y="85.25">O</text>
+      <rect x="46" y="13" width="11.5" height="11.5" rx="1.2" fill="#C6263E"/><rect x="58.5" y="13" width="11.5" height="11.5" rx="1.2" fill="#B82A3F"/><rect x="71" y="13" width="11.5" height="11.5" rx="1.2" fill="#923543"/><rect x="83.5" y="13" width="11.5" height="11.5" rx="1.2" fill="#5E4448"/><rect x="96" y="13" width="11.5" height="11.5" rx="1.2" fill="#574649"/><rect x="108.5" y="13" width="11.5" height="11.5" rx="1.2" fill="#544749"/>
+      <rect x="46" y="25.5" width="11.5" height="11.5" rx="1.2" fill="#B82A3F"/><rect x="58.5" y="25.5" width="11.5" height="11.5" rx="1.2" fill="#C6263E"/><rect x="71" y="25.5" width="11.5" height="11.5" rx="1.2" fill="#843944"/><rect x="83.5" y="25.5" width="11.5" height="11.5" rx="1.2" fill="#644247"/><rect x="96" y="25.5" width="11.5" height="11.5" rx="1.2" fill="#5A4548"/><rect x="108.5" y="25.5" width="11.5" height="11.5" rx="1.2" fill="#574649"/>
+      <rect x="46" y="38" width="11.5" height="11.5" rx="1.2" fill="#5E4448"/><rect x="58.5" y="38" width="11.5" height="11.5" rx="1.2" fill="#7E3B45"/><rect x="71" y="38" width="11.5" height="11.5" rx="1.2" fill="#C6263E"/><rect x="83.5" y="38" width="11.5" height="11.5" rx="1.2" fill="#B22C40"/><rect x="96" y="38" width="11.5" height="11.5" rx="1.2" fill="#713F46"/><rect x="108.5" y="38" width="11.5" height="11.5" rx="1.2" fill="#644247"/>
+      <rect x="46" y="50.5" width="11.5" height="11.5" rx="1.2" fill="#574649"/><rect x="58.5" y="50.5" width="11.5" height="11.5" rx="1.2" fill="#713F46"/><rect x="71" y="50.5" width="11.5" height="11.5" rx="1.2" fill="#B82A3F"/><rect x="83.5" y="50.5" width="11.5" height="11.5" rx="1.2" fill="#C6263E"/><rect x="96" y="50.5" width="11.5" height="11.5" rx="1.2" fill="#7E3B45"/><rect x="108.5" y="50.5" width="11.5" height="11.5" rx="1.2" fill="#6A4047"/>
+      <rect x="46" y="63" width="11.5" height="11.5" rx="1.2" fill="#5A4548"/><rect x="58.5" y="63" width="11.5" height="11.5" rx="1.2" fill="#574649"/><rect x="71" y="63" width="11.5" height="11.5" rx="1.2" fill="#783D45"/><rect x="83.5" y="63" width="11.5" height="11.5" rx="1.2" fill="#923543"/><rect x="96" y="63" width="11.5" height="11.5" rx="1.2" fill="#C6263E"/><rect x="108.5" y="63" width="11.5" height="11.5" rx="1.2" fill="#B22C40"/>
+      <rect x="46" y="75.5" width="11.5" height="11.5" rx="1.2" fill="#644247"/><rect x="58.5" y="75.5" width="11.5" height="11.5" rx="1.2" fill="#5E4448"/><rect x="71" y="75.5" width="11.5" height="11.5" rx="1.2" fill="#6A4047"/><rect x="83.5" y="75.5" width="11.5" height="11.5" rx="1.2" fill="#843944"/><rect x="96" y="75.5" width="11.5" height="11.5" rx="1.2" fill="#B82A3F"/><rect x="108.5" y="75.5" width="11.5" height="11.5" rx="1.2" fill="#C6263E"/>
+    </symbol>
+    <symbol id="tl-shield-fasbio" viewBox="0 0 266 100">
+      <image href="../../docs/img/fasifx/fas-shield-logo.png" x="0" y="0" width="84" height="100"/>
+      <rect x="100" y="8" width="4" height="84" fill="#FFFFFF" fill-opacity="0.55"/>
+      <use href="#tl-site-fasbio" x="120" y="6" width="142.70" height="88"/>
+    </symbol>
+    <symbol id="tl-fas-ifx" viewBox="0 0 122 100">
+      <path class="tree" style="stroke: currentColor; stroke-width: 3.5" d="M3 50 H8 M8 34.375 V65.625 M8 34.375 H17 M17 25 V43.75 M17 25 H27 M27 18.75 V31.25 M27 18.75 H33 M27 31.25 H33 M17 43.75 H33 M8 65.625 H17 M17 56.25 V75 M17 56.25 H33 M17 75 H27 M27 68.75 V81.25 M27 68.75 H33 M27 81.25 H33"/>
+      <text class="tip-letter" x="40" y="22.75">F</text>
+      <text class="tip-letter" x="40" y="35.25">A</text>
+      <text class="tip-letter" x="40" y="47.75">S</text>
+      <text class="tip-letter" x="40" y="60.25">I</text>
+      <text class="tip-letter" x="40" y="72.75">F</text>
+      <text class="tip-letter" x="40" y="85.25">X</text>
+      <rect x="46" y="13" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.95"/><rect x="58.5" y="13" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.88"/><rect x="71" y="13" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.62"/><rect x="83.5" y="13" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.15"/><rect x="96" y="13" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.10"/><rect x="108.5" y="13" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.08"/>
+      <rect x="46" y="25.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.88"/><rect x="58.5" y="25.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.95"/><rect x="71" y="25.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.58"/><rect x="83.5" y="25.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.12"/><rect x="96" y="25.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.14"/><rect x="108.5" y="25.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.10"/>
+      <rect x="46" y="38" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.62"/><rect x="58.5" y="38" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.58"/><rect x="71" y="38" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.95"/><rect x="83.5" y="38" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.25"/><rect x="96" y="38" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.18"/><rect x="108.5" y="38" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.12"/>
+      <rect x="46" y="50.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.15"/><rect x="58.5" y="50.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.12"/><rect x="71" y="50.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.25"/><rect x="83.5" y="50.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.95"/><rect x="96" y="50.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.60"/><rect x="108.5" y="50.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.55"/>
+      <rect x="46" y="63" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.10"/><rect x="58.5" y="63" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.14"/><rect x="71" y="63" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.18"/><rect x="83.5" y="63" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.60"/><rect x="96" y="63" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.95"/><rect x="108.5" y="63" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.88"/>
+      <rect x="46" y="75.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.08"/><rect x="58.5" y="75.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.10"/><rect x="71" y="75.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.12"/><rect x="83.5" y="75.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.55"/><rect x="96" y="75.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.88"/><rect x="108.5" y="75.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.95"/>
+    </symbol>
+    <symbol id="tl-site-fas-ifx" viewBox="1 13 120 74">
+      <rect x="46" y="13" width="74" height="74" rx="1.2" fill="#000000"/>
+      <path fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="square" d="M3 50 H8 M8 34.375 V65.625 M8 34.375 H17 M17 25 V43.75 M17 25 H27 M27 18.75 V31.25 M27 18.75 H33 M27 31.25 H33 M17 43.75 H33 M8 65.625 H17 M17 56.25 V75 M17 56.25 H33 M17 75 H27 M27 68.75 V81.25 M27 68.75 H33 M27 81.25 H33"/>
+      <text class="tip-letter" style="fill: #FFFFFF" x="40" y="22.75">F</text>
+      <text class="tip-letter" style="fill: #FFFFFF" x="40" y="35.25">A</text>
+      <text class="tip-letter" style="fill: #FFFFFF" x="40" y="47.75">S</text>
+      <text class="tip-letter" style="fill: #FFFFFF" x="40" y="60.25">I</text>
+      <text class="tip-letter" style="fill: #FFFFFF" x="40" y="72.75">F</text>
+      <text class="tip-letter" style="fill: #FFFFFF" x="40" y="85.25">X</text>
+      <rect x="46" y="13" width="11.5" height="11.5" rx="1.2" fill="#C6263E"/><rect x="58.5" y="13" width="11.5" height="11.5" rx="1.2" fill="#BC293F"/><rect x="71" y="13" width="11.5" height="11.5" rx="1.2" fill="#9B3242"/><rect x="83.5" y="13" width="11.5" height="11.5" rx="1.2" fill="#5E4448"/><rect x="96" y="13" width="11.5" height="11.5" rx="1.2" fill="#574649"/><rect x="108.5" y="13" width="11.5" height="11.5" rx="1.2" fill="#544749"/>
+      <rect x="46" y="25.5" width="11.5" height="11.5" rx="1.2" fill="#BC293F"/><rect x="58.5" y="25.5" width="11.5" height="11.5" rx="1.2" fill="#C6263E"/><rect x="71" y="25.5" width="11.5" height="11.5" rx="1.2" fill="#953442"/><rect x="83.5" y="25.5" width="11.5" height="11.5" rx="1.2" fill="#5A4548"/><rect x="96" y="25.5" width="11.5" height="11.5" rx="1.2" fill="#5C4548"/><rect x="108.5" y="25.5" width="11.5" height="11.5" rx="1.2" fill="#574649"/>
+      <rect x="46" y="38" width="11.5" height="11.5" rx="1.2" fill="#9B3242"/><rect x="58.5" y="38" width="11.5" height="11.5" rx="1.2" fill="#953442"/><rect x="71" y="38" width="11.5" height="11.5" rx="1.2" fill="#C6263E"/><rect x="83.5" y="38" width="11.5" height="11.5" rx="1.2" fill="#6A4047"/><rect x="96" y="38" width="11.5" height="11.5" rx="1.2" fill="#614348"/><rect x="108.5" y="38" width="11.5" height="11.5" rx="1.2" fill="#5A4548"/>
+      <rect x="46" y="50.5" width="11.5" height="11.5" rx="1.2" fill="#5E4448"/><rect x="58.5" y="50.5" width="11.5" height="11.5" rx="1.2" fill="#5A4548"/><rect x="71" y="50.5" width="11.5" height="11.5" rx="1.2" fill="#6A4047"/><rect x="83.5" y="50.5" width="11.5" height="11.5" rx="1.2" fill="#C6263E"/><rect x="96" y="50.5" width="11.5" height="11.5" rx="1.2" fill="#983342"/><rect x="108.5" y="50.5" width="11.5" height="11.5" rx="1.2" fill="#923543"/>
+      <rect x="46" y="63" width="11.5" height="11.5" rx="1.2" fill="#574649"/><rect x="58.5" y="63" width="11.5" height="11.5" rx="1.2" fill="#5C4548"/><rect x="71" y="63" width="11.5" height="11.5" rx="1.2" fill="#614348"/><rect x="83.5" y="63" width="11.5" height="11.5" rx="1.2" fill="#983342"/><rect x="96" y="63" width="11.5" height="11.5" rx="1.2" fill="#C6263E"/><rect x="108.5" y="63" width="11.5" height="11.5" rx="1.2" fill="#BC293F"/>
+      <rect x="46" y="75.5" width="11.5" height="11.5" rx="1.2" fill="#544749"/><rect x="58.5" y="75.5" width="11.5" height="11.5" rx="1.2" fill="#574649"/><rect x="71" y="75.5" width="11.5" height="11.5" rx="1.2" fill="#5A4548"/><rect x="83.5" y="75.5" width="11.5" height="11.5" rx="1.2" fill="#923543"/><rect x="96" y="75.5" width="11.5" height="11.5" rx="1.2" fill="#BC293F"/><rect x="108.5" y="75.5" width="11.5" height="11.5" rx="1.2" fill="#C6263E"/>
+    </symbol>
+    <symbol id="tl-shield-fas-ifx" viewBox="0 0 266 100">
+      <image href="../../docs/img/fasifx/fas-shield-logo.png" x="0" y="0" width="84" height="100"/>
+      <rect x="100" y="8" width="4" height="84" fill="#FFFFFF" fill-opacity="0.55"/>
+      <use href="#tl-site-fas-ifx" x="120" y="6" width="142.70" height="88"/>
+    </symbol>
+    <symbol id="tl-fas-bio" viewBox="0 0 122 100">
+      <path class="tree" style="stroke: currentColor; stroke-width: 3.5" d="M3 50 H8 M8 34.375 V65.625 M8 34.375 H17 M17 25 V43.75 M17 25 H27 M27 18.75 V31.25 M27 18.75 H33 M27 31.25 H33 M17 43.75 H33 M8 65.625 H17 M17 56.25 V75 M17 56.25 H33 M17 75 H27 M27 68.75 V81.25 M27 68.75 H33 M27 81.25 H33"/>
+      <text class="tip-letter" x="40" y="22.75">F</text>
+      <text class="tip-letter" x="40" y="35.25">A</text>
+      <text class="tip-letter" x="40" y="47.75">S</text>
+      <text class="tip-letter" x="40" y="60.25">B</text>
+      <text class="tip-letter" x="40" y="72.75">I</text>
+      <text class="tip-letter" x="40" y="85.25">O</text>
+      <rect x="46" y="13" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.95"/><rect x="58.5" y="13" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.88"/><rect x="71" y="13" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.62"/><rect x="83.5" y="13" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.15"/><rect x="96" y="13" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.10"/><rect x="108.5" y="13" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.08"/>
+      <rect x="46" y="25.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.88"/><rect x="58.5" y="25.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.95"/><rect x="71" y="25.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.58"/><rect x="83.5" y="25.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.12"/><rect x="96" y="25.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.14"/><rect x="108.5" y="25.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.10"/>
+      <rect x="46" y="38" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.62"/><rect x="58.5" y="38" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.58"/><rect x="71" y="38" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.95"/><rect x="83.5" y="38" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.25"/><rect x="96" y="38" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.18"/><rect x="108.5" y="38" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.12"/>
+      <rect x="46" y="50.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.15"/><rect x="58.5" y="50.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.12"/><rect x="71" y="50.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.25"/><rect x="83.5" y="50.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.95"/><rect x="96" y="50.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.60"/><rect x="108.5" y="50.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.55"/>
+      <rect x="46" y="63" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.10"/><rect x="58.5" y="63" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.14"/><rect x="71" y="63" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.18"/><rect x="83.5" y="63" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.60"/><rect x="96" y="63" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.95"/><rect x="108.5" y="63" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.88"/>
+      <rect x="46" y="75.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.08"/><rect x="58.5" y="75.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.10"/><rect x="71" y="75.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.12"/><rect x="83.5" y="75.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.55"/><rect x="96" y="75.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.88"/><rect x="108.5" y="75.5" width="11.5" height="11.5" rx="1.2" class="cr-solid" fill-opacity="0.95"/>
+    </symbol>
+    <symbol id="tl-site-fas-bio" viewBox="1 13 120 74">
+      <rect x="46" y="13" width="74" height="74" rx="1.2" fill="#000000"/>
+      <path fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="square" d="M3 50 H8 M8 34.375 V65.625 M8 34.375 H17 M17 25 V43.75 M17 25 H27 M27 18.75 V31.25 M27 18.75 H33 M27 31.25 H33 M17 43.75 H33 M8 65.625 H17 M17 56.25 V75 M17 56.25 H33 M17 75 H27 M27 68.75 V81.25 M27 68.75 H33 M27 81.25 H33"/>
+      <text class="tip-letter" style="fill: #FFFFFF" x="40" y="22.75">F</text>
+      <text class="tip-letter" style="fill: #FFFFFF" x="40" y="35.25">A</text>
+      <text class="tip-letter" style="fill: #FFFFFF" x="40" y="47.75">S</text>
+      <text class="tip-letter" style="fill: #FFFFFF" x="40" y="60.25">B</text>
+      <text class="tip-letter" style="fill: #FFFFFF" x="40" y="72.75">I</text>
+      <text class="tip-letter" style="fill: #FFFFFF" x="40" y="85.25">O</text>
+      <rect x="46" y="13" width="11.5" height="11.5" rx="1.2" fill="#C6263E"/><rect x="58.5" y="13" width="11.5" height="11.5" rx="1.2" fill="#BC293F"/><rect x="71" y="13" width="11.5" height="11.5" rx="1.2" fill="#9B3242"/><rect x="83.5" y="13" width="11.5" height="11.5" rx="1.2" fill="#5E4448"/><rect x="96" y="13" width="11.5" height="11.5" rx="1.2" fill="#574649"/><rect x="108.5" y="13" width="11.5" height="11.5" rx="1.2" fill="#544749"/>
+      <rect x="46" y="25.5" width="11.5" height="11.5" rx="1.2" fill="#BC293F"/><rect x="58.5" y="25.5" width="11.5" height="11.5" rx="1.2" fill="#C6263E"/><rect x="71" y="25.5" width="11.5" height="11.5" rx="1.2" fill="#953442"/><rect x="83.5" y="25.5" width="11.5" height="11.5" rx="1.2" fill="#5A4548"/><rect x="96" y="25.5" width="11.5" height="11.5" rx="1.2" fill="#5C4548"/><rect x="108.5" y="25.5" width="11.5" height="11.5" rx="1.2" fill="#574649"/>
+      <rect x="46" y="38" width="11.5" height="11.5" rx="1.2" fill="#9B3242"/><rect x="58.5" y="38" width="11.5" height="11.5" rx="1.2" fill="#953442"/><rect x="71" y="38" width="11.5" height="11.5" rx="1.2" fill="#C6263E"/><rect x="83.5" y="38" width="11.5" height="11.5" rx="1.2" fill="#6A4047"/><rect x="96" y="38" width="11.5" height="11.5" rx="1.2" fill="#614348"/><rect x="108.5" y="38" width="11.5" height="11.5" rx="1.2" fill="#5A4548"/>
+      <rect x="46" y="50.5" width="11.5" height="11.5" rx="1.2" fill="#5E4448"/><rect x="58.5" y="50.5" width="11.5" height="11.5" rx="1.2" fill="#5A4548"/><rect x="71" y="50.5" width="11.5" height="11.5" rx="1.2" fill="#6A4047"/><rect x="83.5" y="50.5" width="11.5" height="11.5" rx="1.2" fill="#C6263E"/><rect x="96" y="50.5" width="11.5" height="11.5" rx="1.2" fill="#983342"/><rect x="108.5" y="50.5" width="11.5" height="11.5" rx="1.2" fill="#923543"/>
+      <rect x="46" y="63" width="11.5" height="11.5" rx="1.2" fill="#574649"/><rect x="58.5" y="63" width="11.5" height="11.5" rx="1.2" fill="#5C4548"/><rect x="71" y="63" width="11.5" height="11.5" rx="1.2" fill="#614348"/><rect x="83.5" y="63" width="11.5" height="11.5" rx="1.2" fill="#983342"/><rect x="96" y="63" width="11.5" height="11.5" rx="1.2" fill="#C6263E"/><rect x="108.5" y="63" width="11.5" height="11.5" rx="1.2" fill="#BC293F"/>
+      <rect x="46" y="75.5" width="11.5" height="11.5" rx="1.2" fill="#544749"/><rect x="58.5" y="75.5" width="11.5" height="11.5" rx="1.2" fill="#574649"/><rect x="71" y="75.5" width="11.5" height="11.5" rx="1.2" fill="#5A4548"/><rect x="83.5" y="75.5" width="11.5" height="11.5" rx="1.2" fill="#923543"/><rect x="96" y="75.5" width="11.5" height="11.5" rx="1.2" fill="#BC293F"/><rect x="108.5" y="75.5" width="11.5" height="11.5" rx="1.2" fill="#C6263E"/>
+    </symbol>
+    <symbol id="tl-shield-fas-bio" viewBox="0 0 266 100">
+      <image href="../../docs/img/fasifx/fas-shield-logo.png" x="0" y="0" width="84" height="100"/>
+      <rect x="100" y="8" width="4" height="84" fill="#FFFFFF" fill-opacity="0.55"/>
+      <use href="#tl-site-fas-bio" x="120" y="6" width="142.70" height="88"/>
+    </symbol>
+
   </defs>
 </svg>
 
 <main>
   <h1>Logo concepts – Harvard FAS Informatics</h1>
   <p class="intro">
-    Rough directions that bring bioinformatics into the mark, newest round first. Round 12 compares backdrops that either disappear or look deliberate. Round 11 tests the square 3d over every banner photo. Round 10 makes 3d's heatmap square. Round 9 tests 3i's colors on the site's dark header and banner. Round 8 puts the Lineage tree on a larger heatmap. Round 7 has heatmaps with no letters. Round 6 redoes every fasifx concept with fasinfo. Round 5 spells FASIFX in the heatmap from concept 3. Round 4 tries the
+    Rough directions that bring bioinformatics into the mark, newest round first. Round 13 puts a letter at each tree tip, for fun. Round 12 compares backdrops that either disappear or look deliberate. Round 11 tests the square 3d over every banner photo. Round 10 makes 3d's heatmap square. Round 9 tests 3i's colors on the site's dark header and banner. Round 8 puts the Lineage tree on a larger heatmap. Round 7 has heatmaps with no letters. Round 6 redoes every fasifx concept with fasinfo. Round 5 spells FASIFX in the heatmap from concept 3. Round 4 tries the
     right-facing Lineage with 3D bars like the original logo, and with text worked into it. Round 3
     turns Lineage to face right and pairs it with the Harvard shield in mockups of the site header.
     Round 1 (1–4) has Lineage and three letter-based ideas, and Round 2 (5–9) is built around a
@@ -892,6 +1046,188 @@
     backgrounds, at favicon sizes, and as a horizontal lockup with the name. These are sketches
     meant to compare ideas, not finished artwork. The current mark is at the bottom for reference.
   </p>
+
+  <h2 class="round">Round 13 – Letters at the tree tips (for fun)</h2>
+
+  <!-- ===================== Round 13: FASIFX on the 3d tree ===================== -->
+  <section class="concept">
+    <h2>FASIFX on the 3d tree <span>a letter at each tip, like a heatmap's row labels</span></h2>
+    <p>One letter per tip of the 3d square tree. The tree pairs the rows, so the word groups as FA · SI · FX. On the banner and in the header it is shown in the site colors with the solid black
+      flush backdrop. In the header the letters are only about 2px tall, so there they read as texture.</p>
+    <div class="tiles">
+      <div class="tile"><span class="label">Light</span>
+        <svg viewBox="0 0 122 100" width="171" height="140"><use href="#tl-fasifx" x="0" y="0" width="122" height="100"/></svg></div>
+      <div class="tile dark"><span class="label">Dark</span>
+        <svg viewBox="0 0 122 100" width="171" height="140"><use href="#tl-fasifx" x="0" y="0" width="122" height="100"/></svg></div>
+      <div class="tile wide"><span class="label">Home banner, site colors</span>
+        <div class="bt-grid">
+          <figure>
+            <div class="bt-bg" style="background-image: url('../../docs/img/banners/IMG_3075.jpg'); background-position: center 48%">
+              <div class="bt-inner"><div class="r12-lockup">
+                <svg viewBox="1 13 120 74" width="92" height="57" role="img" aria-label="FAS Informatics mark"><use href="#tl-site-fasifx" x="1" y="13" width="120" height="74"/></svg>
+                <span class="bt-rule"></span>
+                <span class="bt-text">HARVARD<br>INFORMATICS</span>
+              </div></div>
+            </div>
+            <figcaption>IMG_3075.jpg – Snowy Harvard Yard</figcaption>
+          </figure>
+          <figure>
+            <div class="bt-bg" style="background-image: url('../../docs/img/banners/IMG_7404.jpg'); background-position: center 50%">
+              <div class="bt-inner"><div class="r12-lockup">
+                <svg viewBox="1 13 120 74" width="92" height="57" role="img" aria-label="FAS Informatics mark"><use href="#tl-site-fasifx" x="1" y="13" width="120" height="74"/></svg>
+                <span class="bt-rule"></span>
+                <span class="bt-text">HARVARD<br>INFORMATICS</span>
+              </div></div>
+            </div>
+            <figcaption>IMG_7404.jpg – Flock of birds (default image)</figcaption>
+          </figure>
+        </div></div>
+      <div class="tile wide"><span class="label">Header at the current logo height (24px)</span>
+        <div class="hdr-list"><figure><div class="hdr-wrap">
+          <div class="hdr">
+            <svg viewBox="0 0 266 100" width="64" height="24" role="img" aria-label="Harvard shield and FAS Informatics mark"><use href="#tl-shield-fasifx" x="0" y="0" width="266" height="100"/></svg>
+            <span class="hdr-title">Harvard FAS Informatics Group</span>
+            <span class="hdr-search">Search</span>
+          </div>
+          <div class="hdr-tabs"><span class="on">About</span><span>Events &amp; Workshops</span><span>Research &amp; Publications</span><span>Software</span><span>Resources</span><span>FAQ</span><span>Contact Us</span></div>
+        </div></figure></div></div>
+    </div>
+  </section>
+
+  <!-- ===================== Round 13: FASBIO on the 3d tree ===================== -->
+  <section class="concept">
+    <h2>FASBIO on the 3d tree <span>a letter at each tip, like a heatmap's row labels</span></h2>
+    <p>The same with FASBIO, which groups as FA · SB · IO. On the banner and in the header it is shown in the site colors with the solid black
+      flush backdrop. In the header the letters are only about 2px tall, so there they read as texture.</p>
+    <div class="tiles">
+      <div class="tile"><span class="label">Light</span>
+        <svg viewBox="0 0 122 100" width="171" height="140"><use href="#tl-fasbio" x="0" y="0" width="122" height="100"/></svg></div>
+      <div class="tile dark"><span class="label">Dark</span>
+        <svg viewBox="0 0 122 100" width="171" height="140"><use href="#tl-fasbio" x="0" y="0" width="122" height="100"/></svg></div>
+      <div class="tile wide"><span class="label">Home banner, site colors</span>
+        <div class="bt-grid">
+          <figure>
+            <div class="bt-bg" style="background-image: url('../../docs/img/banners/IMG_3075.jpg'); background-position: center 48%">
+              <div class="bt-inner"><div class="r12-lockup">
+                <svg viewBox="1 13 120 74" width="92" height="57" role="img" aria-label="FAS Informatics mark"><use href="#tl-site-fasbio" x="1" y="13" width="120" height="74"/></svg>
+                <span class="bt-rule"></span>
+                <span class="bt-text">HARVARD<br>INFORMATICS</span>
+              </div></div>
+            </div>
+            <figcaption>IMG_3075.jpg – Snowy Harvard Yard</figcaption>
+          </figure>
+          <figure>
+            <div class="bt-bg" style="background-image: url('../../docs/img/banners/IMG_7404.jpg'); background-position: center 50%">
+              <div class="bt-inner"><div class="r12-lockup">
+                <svg viewBox="1 13 120 74" width="92" height="57" role="img" aria-label="FAS Informatics mark"><use href="#tl-site-fasbio" x="1" y="13" width="120" height="74"/></svg>
+                <span class="bt-rule"></span>
+                <span class="bt-text">HARVARD<br>INFORMATICS</span>
+              </div></div>
+            </div>
+            <figcaption>IMG_7404.jpg – Flock of birds (default image)</figcaption>
+          </figure>
+        </div></div>
+      <div class="tile wide"><span class="label">Header at the current logo height (24px)</span>
+        <div class="hdr-list"><figure><div class="hdr-wrap">
+          <div class="hdr">
+            <svg viewBox="0 0 266 100" width="64" height="24" role="img" aria-label="Harvard shield and FAS Informatics mark"><use href="#tl-shield-fasbio" x="0" y="0" width="266" height="100"/></svg>
+            <span class="hdr-title">Harvard FAS Informatics Group</span>
+            <span class="hdr-search">Search</span>
+          </div>
+          <div class="hdr-tabs"><span class="on">About</span><span>Events &amp; Workshops</span><span>Research &amp; Publications</span><span>Software</span><span>Resources</span><span>FAQ</span><span>Contact Us</span></div>
+        </div></figure></div></div>
+    </div>
+  </section>
+
+  <!-- ===================== Round 13: FAS | IFX, clustered ===================== -->
+  <section class="concept">
+    <h2>FAS | IFX, clustered <span>a letter at each tip, like a heatmap's row labels</span></h2>
+    <p>The tree and heatmap redrawn so the clustering splits the word in two: FAS and IFX are the two branches of the tree and the two blocks of the heatmap. On the banner and in the header it is shown in the site colors with the solid black
+      flush backdrop. In the header the letters are only about 2px tall, so there they read as texture.</p>
+    <div class="tiles">
+      <div class="tile"><span class="label">Light</span>
+        <svg viewBox="0 0 122 100" width="171" height="140"><use href="#tl-fas-ifx" x="0" y="0" width="122" height="100"/></svg></div>
+      <div class="tile dark"><span class="label">Dark</span>
+        <svg viewBox="0 0 122 100" width="171" height="140"><use href="#tl-fas-ifx" x="0" y="0" width="122" height="100"/></svg></div>
+      <div class="tile wide"><span class="label">Home banner, site colors</span>
+        <div class="bt-grid">
+          <figure>
+            <div class="bt-bg" style="background-image: url('../../docs/img/banners/IMG_3075.jpg'); background-position: center 48%">
+              <div class="bt-inner"><div class="r12-lockup">
+                <svg viewBox="1 13 120 74" width="92" height="57" role="img" aria-label="FAS Informatics mark"><use href="#tl-site-fas-ifx" x="1" y="13" width="120" height="74"/></svg>
+                <span class="bt-rule"></span>
+                <span class="bt-text">HARVARD<br>INFORMATICS</span>
+              </div></div>
+            </div>
+            <figcaption>IMG_3075.jpg – Snowy Harvard Yard</figcaption>
+          </figure>
+          <figure>
+            <div class="bt-bg" style="background-image: url('../../docs/img/banners/IMG_7404.jpg'); background-position: center 50%">
+              <div class="bt-inner"><div class="r12-lockup">
+                <svg viewBox="1 13 120 74" width="92" height="57" role="img" aria-label="FAS Informatics mark"><use href="#tl-site-fas-ifx" x="1" y="13" width="120" height="74"/></svg>
+                <span class="bt-rule"></span>
+                <span class="bt-text">HARVARD<br>INFORMATICS</span>
+              </div></div>
+            </div>
+            <figcaption>IMG_7404.jpg – Flock of birds (default image)</figcaption>
+          </figure>
+        </div></div>
+      <div class="tile wide"><span class="label">Header at the current logo height (24px)</span>
+        <div class="hdr-list"><figure><div class="hdr-wrap">
+          <div class="hdr">
+            <svg viewBox="0 0 266 100" width="64" height="24" role="img" aria-label="Harvard shield and FAS Informatics mark"><use href="#tl-shield-fas-ifx" x="0" y="0" width="266" height="100"/></svg>
+            <span class="hdr-title">Harvard FAS Informatics Group</span>
+            <span class="hdr-search">Search</span>
+          </div>
+          <div class="hdr-tabs"><span class="on">About</span><span>Events &amp; Workshops</span><span>Research &amp; Publications</span><span>Software</span><span>Resources</span><span>FAQ</span><span>Contact Us</span></div>
+        </div></figure></div></div>
+    </div>
+  </section>
+
+  <!-- ===================== Round 13: FAS | BIO, clustered ===================== -->
+  <section class="concept">
+    <h2>FAS | BIO, clustered <span>a letter at each tip, like a heatmap's row labels</span></h2>
+    <p>The same split with FASBIO: FAS and BIO. On the banner and in the header it is shown in the site colors with the solid black
+      flush backdrop. In the header the letters are only about 2px tall, so there they read as texture.</p>
+    <div class="tiles">
+      <div class="tile"><span class="label">Light</span>
+        <svg viewBox="0 0 122 100" width="171" height="140"><use href="#tl-fas-bio" x="0" y="0" width="122" height="100"/></svg></div>
+      <div class="tile dark"><span class="label">Dark</span>
+        <svg viewBox="0 0 122 100" width="171" height="140"><use href="#tl-fas-bio" x="0" y="0" width="122" height="100"/></svg></div>
+      <div class="tile wide"><span class="label">Home banner, site colors</span>
+        <div class="bt-grid">
+          <figure>
+            <div class="bt-bg" style="background-image: url('../../docs/img/banners/IMG_3075.jpg'); background-position: center 48%">
+              <div class="bt-inner"><div class="r12-lockup">
+                <svg viewBox="1 13 120 74" width="92" height="57" role="img" aria-label="FAS Informatics mark"><use href="#tl-site-fas-bio" x="1" y="13" width="120" height="74"/></svg>
+                <span class="bt-rule"></span>
+                <span class="bt-text">HARVARD<br>INFORMATICS</span>
+              </div></div>
+            </div>
+            <figcaption>IMG_3075.jpg – Snowy Harvard Yard</figcaption>
+          </figure>
+          <figure>
+            <div class="bt-bg" style="background-image: url('../../docs/img/banners/IMG_7404.jpg'); background-position: center 50%">
+              <div class="bt-inner"><div class="r12-lockup">
+                <svg viewBox="1 13 120 74" width="92" height="57" role="img" aria-label="FAS Informatics mark"><use href="#tl-site-fas-bio" x="1" y="13" width="120" height="74"/></svg>
+                <span class="bt-rule"></span>
+                <span class="bt-text">HARVARD<br>INFORMATICS</span>
+              </div></div>
+            </div>
+            <figcaption>IMG_7404.jpg – Flock of birds (default image)</figcaption>
+          </figure>
+        </div></div>
+      <div class="tile wide"><span class="label">Header at the current logo height (24px)</span>
+        <div class="hdr-list"><figure><div class="hdr-wrap">
+          <div class="hdr">
+            <svg viewBox="0 0 266 100" width="64" height="24" role="img" aria-label="Harvard shield and FAS Informatics mark"><use href="#tl-shield-fas-bio" x="0" y="0" width="266" height="100"/></svg>
+            <span class="hdr-title">Harvard FAS Informatics Group</span>
+            <span class="hdr-search">Search</span>
+          </div>
+          <div class="hdr-tabs"><span class="on">About</span><span>Events &amp; Workshops</span><span>Research &amp; Publications</span><span>Software</span><span>Resources</span><span>FAQ</span><span>Contact Us</span></div>
+        </div></figure></div></div>
+    </div>
+  </section>
 
   <h2 class="round">Round 12 – A backdrop that disappears or looks deliberate</h2>
 
