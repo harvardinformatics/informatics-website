@@ -13,35 +13,11 @@ The FAS Informatics Group creates and hosts events such as workshops, short trai
 
 <!-- --- -->
 
-### :material-monitor-account: Short Trainings (virtual)
+<!-- ### :material-monitor-account: Short Trainings (virtual) -->
 
-#### Introduction to single-cell RNA-seq
+<!-- --- -->
 
-*Part 1: December 8, 2026 10 AM - 11 AM*
-
-*Part 2: December 15, 2026 10 AM - 11 AM*
-
-This 2 part training will introduce students to the basics of single-cell RNA-seq analysis. In the first session, we'll go over basic quality control of scRNA data. In the second session, we'll go over some downstream analysis of scRNA data.
-
-**Register**
-
-[Zoom Registration](https://harvard.zoom.us/meeting/register/fK2mS26iTDuqO6NhuEtGWA#/registration){ .md-button .md-button--primary .centered }
-
-**Part 1 content**
-
-[Download RMD file :octicons-download-24:](../workshops/short-trainings/scRNA-intro/SinglecellRNAseq.Rmd){ .md-button }
-[View rendered notebook :material-arrow-right:](../workshops/short-trainings/scRNA-intro/SinglecellRNAseq.md){ .md-button }
-{: .button-row }
-
-**Part 2 content**
-
-[Download RMD file :octicons-download-24:](../workshops/short-trainings/scRNA-intro/SinglecellRNAseq_part2.Rmd){ .md-button }
-[View rendered notebook :material-arrow-right:](../workshops/short-trainings/scRNA-intro/SinglecellRNAseq_part2.md){ .md-button }
-{: .button-row }
-
----
-
-<!-- Our Fall 2026 workshops have concluded. Check back soon for our Spring 2027 schedule! -->
+Our Fall 2026 workshops have concluded. Check back soon for our Spring 2027 schedule!
 
 *To view our most up to date workshop materials, check the [Latest Workshop Content](#latest-workshop-content) section below.*
 
@@ -73,19 +49,11 @@ To be added to the Comparative Genomics User Group mailing list, fill out the fo
 
 We host programming and pizza events the second Wednesday of every month. Join us in our office in [Northwest Building :octicons-link-external-24:](https://maps.app.goo.gl/1MqNswcVaTYcCx68A){:target="_blank"} room B227.45 from 4:00 to 6:00 pm for a casual evening of coding, pizza, and conversation. Bring your laptop and any project you are working on, or just come to hang out and learn from others!
 
-Fall 2026 Programming & Pizza dates:
+<!-- Fall 2026 Programming & Pizza dates: -->
 
 <!-- <span style="color:gray;">:fontawesome-solid-pizza-slice: February 11, Northwest Building room B227.45, 4:00-6:00PM</span> -->
 
-<span style="color:gray;">:fontawesome-solid-pizza-slice: September 9, Northwest Building room B227.45, 4:00-6:00PM</span>
-
-<span style="color:gray;">:fontawesome-solid-pizza-slice: October 14, Northwest Building room B227.45, 4:00-6:00PM</span>
-
-<span style="color:gray;">:fontawesome-solid-pizza-slice: November 11, Northwest Building room B227.45, 4:00-6:00PM</span>
-
-:fontawesome-solid-pizza-slice: December 9, Northwest Building room B227.45, 4:00-6:00PM
-
-<!-- :material-arrow-right-bottom: **These will return in the Fall of 2026!** :fontawesome-solid-pizza-slice: -->
+:material-arrow-right-bottom: **These will return in the Spring of 2027!** :fontawesome-solid-pizza-slice:
 
 ## Calendar
 
@@ -159,9 +127,9 @@ This course assumes no coding background and is suitable for beginners.
 
 This two part intermediate level workshop introduces students to [Snakemake :octicons-link-external-24:](https://snakemake.readthedocs.io/en/stable/){:target="_blank"}, a workflow management system that allows you to create reproducible and scalable data analysis pipelines. In the first session we cover understanding the basics of **running** a Snakemake workflow. In the second session, we build on the first session and learn how to **write** a Snakemake workflow from scratch.  
 
----
-
 [Snakemake Workshop Landing Page :material-arrow-right:](../workshops/snakemake/index.md){ .md-button .md-button--primary .centered }
+
+---
 
 ### <span class="twemoji">{% include "assets/.icons/custom/nextflow-icon.svg" %}</span> Introduction to Nextflow (Fall 2025)
 
@@ -230,7 +198,7 @@ Part 2 covers cluster marker gene discover, cell type annotation, and for multi-
 
 - ##### :material-dna: Part 1
 
-    October 29, 2025, 12:00-1:00PM (Virtual)
+    December 8, 2026, 10:00-11:00AM (Virtual)
 
     [Download RMD file :octicons-download-24:](../workshops/short-trainings/scRNA-intro/SinglecellRNAseq.Rmd){ .md-button }
    
@@ -238,7 +206,7 @@ Part 2 covers cluster marker gene discover, cell type annotation, and for multi-
 
 - ##### :material-dna: Part 2
 
-    November 5, 2025, 12:00-1:00PM (Virtual)
+    December 15, 2026, 10:00-11:00AM (Virtual)
 
     [Download RMD file :octicons-download-24:](../workshops/short-trainings/scRNA-intro/SinglecellRNAseq_part2.Rmd){ .md-button }
     

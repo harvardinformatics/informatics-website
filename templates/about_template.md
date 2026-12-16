@@ -6,7 +6,7 @@ template: home.html
 
 ## Mission & Services 
 
-The Harvard Faculty of Arts and Sciences Informatics Group (FAS Informatics) is a small group of scientists and software developers working to advance research and teaching by facilitiating computational analysis of scientific data. While our background is primarily in biology and biological data, we are happy to assist in any data science tasks. We work closely with data-generating scientific cores and with students, postdocs, and faculty in analyzing data to help make research and discovery efficient and productive. 
+The Harvard Faculty of Arts and Sciences Informatics Group (FAS Informatics) is a small group of scientists and software developers working to advance the research and teaching of the computational analysis of scientific data. While our background is primarily in biology and biological data, we are happy to assist in any data science tasks. We work closely with data-generating scientific cores and with students, postdocs, and faculty in analyzing data to help make research and discovery efficient and productive. 
 
 The mission of the Bioinformatics Core includes training, consulting, and research. We organize in several ways to facilitate these goals.
 
@@ -43,19 +43,19 @@ Visit our Workshops & Events page to see our schedule and view past workshop mat
 
 ### One-on-one advising through Consults
 
-We also offer one-on-one consultations to researchers who need help with their projects. This includes assistance with data analysis, troubleshooting computational methods, and advice on best practices in bioinformatics. Our team is composed of experts in various areas of computational biology, and we are committed to helping researchers at all levels, from undergraduates to faculty. A consult can consist of one or more meetings, in-person or virtual, depending on the needs of the researcher. Additionally, we also host office hours every Wednesday from 1:30 to 4:00 PM in our office (B227 Northwest Science Building), where researchers can drop by for quick questions or advice, and we have a Slack channel open to the Harvard community where we are available to answer questions.
+We also offer one-on-one consultations to researchers who need help with their projects. This includes assistance with data analysis, troubleshooting computational methods, and advice on best practices in bioinformatics. Our team is composed of experts in various areas of computational biology, and we are committed to helping researchers at all levels, from undergraduates to faculty. A consult can consist of one or more meetings, in-person or virtual, depending on the needs of the researcher. Additionally, host office hours every Wednesday from 1:30 to 4:00 PM in our office (B227 Northwest Science Building), where researchers can drop by for quick questions or advice, and we have a Slack channel open to the Harvard community where we are available to answer questions.
 
 To schedule a consult or view info about office hours and our Slack channel, please visit our Contact page:
 
 [Contact us :material-arrow-right:](contact/index.md){ .md-button .md-button--primary .centered }
 
-??? success "Click see a samlping of some recent FAS Informatics Consults"
+??? success "Click to see a sampling of some recent FAS Informatics Consults"
 
     **Consultee**: A grad student in the [Neafsey lab :octicons-link-external-24:](https://hsph.harvard.edu/research/neafsey-lab/){:target="_blank"} ([HSPH :octicons-link-external-24:](https://hsph.harvard.edu/){:target="_blank"})
 
     **Lead Bioinformatician**: Lei Ma
 
-    A nextflow pipeline wasn't running properly on the Harvard cluster and we were able to help the grad student setup their config file to get it going.
+    A Nextflow pipeline wasn't running properly on the Harvard cluster and we were able to help the grad student set up their config file to get it going.
 
     ---
 
@@ -67,9 +67,9 @@ To schedule a consult or view info about office hours and our Slack channel, ple
 
     ---
 
-    **Consultee**: [Woo lab :octicons-link-external-24:](https://www.woolab.org/){:target="_blank"} ([Chemistry & Chemical biology :octicons-link-external-24:](https://www.chemistry.harvard.edu/){:target="_blank"})
+    **Consultee**: [Woo lab :octicons-link-external-24:](https://www.woolab.org/){:target="_blank"} ([Chemistry & Chemical Biology :octicons-link-external-24:](https://www.chemistry.harvard.edu/){:target="_blank"})
 
-    **Lead Bioinformatician**: Danielle Khost and Tim Sackton
+    **Lead Bioinformaticians**: Danielle Khost and Tim Sackton
 
     The Woo lab was examining the effects several pharmaceutical compounds had on transcription and intron skipping and noticed some discrepancies in their read mapping. They asked us to see if we could recapitulate the result, and we developed some custom code to analyze the proportion of intron skipping between treatment conditions. 
 
@@ -79,7 +79,7 @@ To schedule a consult or view info about office hours and our Slack channel, ple
 
     **Lead Bioinformatician**: Gregg Thomas
 
-    A project required random sub-sampling of 10x Genomics single cell ATACseq generated reads. This required development of a small Snakemake workflow.
+    A project required random sub-sampling of 10x Genomics single-cell ATAC-seq generated reads. This required development of a small Snakemake workflow.
 
     ---
 
@@ -120,7 +120,7 @@ As of February 2025, Software Operations has moved to [Research Computing :octic
 
 ## Where to Find Us
 
-We are located in [Northwest Science Building :octicons-link-external-24:](https://mapprod.cadm.harvard.edu/portal/apps/indoors/?appid=2c3969f8d1b14147920610a68f6db713&itemUniqueIdField=facility_id&itemSourceKey=Facilities&itemUniqueId=CA-04560){:target="_blank"}, on the B2 floor, near the [Bauer Sequencing Core :octicons-link-external-24:](https://bauercore.fas.harvard.edu/){:target="_blank"}. Our offices are in the B227 suite. We hold regular office hours, and you can also contact us [here](contact/index.md).
+We are located in the [Northwest Science Building :octicons-link-external-24:](https://mapprod.cadm.harvard.edu/portal/apps/indoors/?appid=2c3969f8d1b14147920610a68f6db713&itemUniqueIdField=facility_id&itemSourceKey=Facilities&itemUniqueId=CA-04560){:target="_blank"}, on the B2 floor, near the [Bauer Sequencing Core :octicons-link-external-24:](https://bauercore.fas.harvard.edu/){:target="_blank"}. Our offices are in the B227 suite. We hold regular office hours, and you can also contact us [here](contact/index.md).
 
 Harvard FAS Informatics Group  
 [Northwest Building :octicons-link-external-24:](https://nw.fas.harvard.edu/){:target="_blank"} B227  

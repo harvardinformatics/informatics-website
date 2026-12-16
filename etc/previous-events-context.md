@@ -400,3 +400,28 @@ In this two part workshop, we'll do hands on activities centered around end-to-e
 For more information and registration, click the button below:
 
 [Register Here :octicons-link-external-24:](https://docs.google.com/forms/d/e/1FAIpQLSe52EZeC6FmoAz35bu3gv6QA2U5FGws5Fgg3W-37XFbeb9NJg/viewform){:target="_blank" .md-button .md-button--primary .centered }
+
+
+#### Introduction to single-cell RNA-seq
+
+*Part 1: December 8, 2026 10 AM - 11 AM*
+
+*Part 2: December 15, 2026 10 AM - 11 AM*
+
+This 2 part training will introduce students to the basics of single-cell RNA-seq analysis. In the first session, we'll go over basic quality control of scRNA data. In the second session, we'll go over some downstream analysis of scRNA data.
+
+**Register**
+
+[Zoom Registration](https://harvard.zoom.us/meeting/register/fK2mS26iTDuqO6NhuEtGWA#/registration){ .md-button .md-button--primary .centered }
+
+**Part 1 content**
+
+[Download RMD file :octicons-download-24:](../workshops/short-trainings/scRNA-intro/SinglecellRNAseq.Rmd){ .md-button }
+[View rendered notebook :material-arrow-right:](../workshops/short-trainings/scRNA-intro/SinglecellRNAseq.md){ .md-button }
+{: .button-row }
+
+**Part 2 content**
+
+[Download RMD file :octicons-download-24:](../workshops/short-trainings/scRNA-intro/SinglecellRNAseq_part2.Rmd){ .md-button }
+[View rendered notebook :material-arrow-right:](../workshops/short-trainings/scRNA-intro/SinglecellRNAseq_part2.md){ .md-button }
+{: .button-row }
