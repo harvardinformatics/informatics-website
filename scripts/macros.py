@@ -251,22 +251,25 @@ def define_env(env):
 
             # Additional formatting for bioRxiv
             if journal == "bioRxiv":
-                pages = '';
+                pages = ''
+                journal_str = f"*{journal}*"
             else:
-                journal += ". "
+                journal_str = f"*{journal}*. "
 
             # Additional formatting for issue number
             if number:
                 number = f"({number})"
 
-            # Additionaly formatting for pages
+            # Additionally formatting for pages
             if pages and (volume or number):
                 pages = f":{pages}"
 
             # Construct the citation string
-            citation = f"* {author_str}. {year}. {title}. *{journal}*{volume}{number}{pages}."
+            citation = f"* {author_str}. {year}. {title}. {journal_str}{volume}{number}{pages}"
+            if not citation.endswith('. '):
+                citation += '. '
             if url:
-                citation += f' [Link :octicons-link-external-24:]({url}){{target="_blank"}}'
+                citation += f'[Link :octicons-link-external-24:]({url}){{target="_blank"}}'
 
             # Add the citation to the output string    
             output_string += "    " + citation + '\n\n'

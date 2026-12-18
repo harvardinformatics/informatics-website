@@ -60,7 +60,7 @@ markdown_extensions:
         custom_icons:
           - docs/assets/.icons 
 
-theme:  
+theme: 
   name: material 
   custom_dir: docs/assets
   features:
